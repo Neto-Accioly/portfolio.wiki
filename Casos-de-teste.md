@@ -4,23 +4,25 @@ Baseado na ISO-29119-3.
 
 ---
 
-## CT01 – Criar Tarefa no Kanban
+## CT01 – Criar Tarefa no Jiraya
 
 **ID:** CT01  
-**Título:** Validar a criação de uma nova tarefa no Kanban  
+**Título:** Validar a criação de uma nova tarefa no Jiraya
 **Prioridade:** Alta  
 **Rastreabilidade:** RF01 – O usuário deve poder criar uma nova tarefa informando título, descrição, prioridade e tipo.  
 
 **Pré-Condições:**  
-- Usuário acessa o sistema e está autenticado (quando aplicável).  
-- O formulário de criação de tarefa está disponível na *Toolbar*.  
+- Usuário acessa o Jiraya.  
+- Os campos " Título", "descrição", "tipo" e "prioridade" estão disponíveis para criação de uma tarefa.  
 
 **Passos:**  
 | Ação                                                                 | Resultado Esperado                                                     |
 |----------------------------------------------------------------------|------------------------------------------------------------------------|
-| Passo 1: Clicar no botão "Adicionar Tarefa"                          | Formulário de nova tarefa é exibido                                    |
-| Passo 2: Preencher título, descrição, prioridade e tipo              | Dados inseridos corretamente                                           |
-| Passo 3: Clicar em "Salvar"                                          | Nova tarefa criada e exibida na coluna *Backlog* do Kanban             |
+| Passo 1: Clicar no campo "Título", preenchendo com o título da tarefa | A informação inserida está visível                                     |
+| Passo 2: Clicar no campo "Descrição", preenchendo o campo com a informação | A informação inserida está visível                                |
+| Passo 3: Clicar no campo "Prioridade"                                | São exibidas as opções "Baixa, Média e Alta" para escolha              |
+| Passo 4: Clicar em "Adicionar ao Backlog"                            | A tarefa criada é exibida na coluna "Backlog"                          |
+       
 
 **Pós-Condições:**  
 - Tarefa registrada e visível no Kanban.  
@@ -42,8 +44,8 @@ Baseado na ISO-29119-3.
 **Passos:**  
 | Ação                                                                 | Resultado Esperado                                                     |
 |----------------------------------------------------------------------|------------------------------------------------------------------------|
-| Passo 1: Acessar tarefa e abrir o modal de detalhes                  | Modal exibido com aba de comentários visível                          |
-| Passo 2: Inserir texto no campo de comentário e clicar em "Adicionar"| Comentário listado imediatamente abaixo da tarefa                     |
+| Passo 1: Clicar na tarefa, abrindo o modal de detalhes                  | Modal exibido com campo de comentários visível                          |
+| Passo 2: Inserir texto no campo de comentário e clicar em "Adicionar"| Comentário listado imediatamente acima do campo comentários da tarefa                     |
 | Passo 3: Repetir processo anexando imagem/vídeo junto ao comentário  | Comentário exibido com link/preview para o arquivo anexo               |
 
 **Pós-Condições:**  

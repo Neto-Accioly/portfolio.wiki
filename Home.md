@@ -1,105 +1,71 @@
-# **Análise Geral do Projeto**
+# Análise Geral do Projeto
 
-**Jiraiya** é uma plataforma web para gestão de projetos, focada em Kanban, documentação de casos de teste, controle de bugs, evidências e métricas de acompanhamento. O sistema é moderno, responsivo e pensado para equipes ágeis.
+**Jiraiya** é uma plataforma web para gestão de projetos, focada em Kanban, documentação de casos de teste, controle de bugs, evidências e métricas de acompanhamento. O sistema é moderno, responsivo e pensado para equipes ágeis.
 
-## 1. Requisitos Funcionais
+---
 
-### 1.1. Gestão de Tarefas (Kanban)
+## 1. Requisitos Funcionais (Backlog)
 
-- O sistema deve permitir criar tarefas com título, descrição, prioridade e tipo.
-- As tarefas devem ser movidas entre as colunas do Kanban via drag & drop.
-- As colunas do Kanban são: **Backlog**, **Pendente Para Dev**, **Em Desenvolvimento**, **Code Review**, **Pendente para QA**, **Em Testes**, **Fixing**, **Pronto**.
-- Deve ser possível editar e excluir tarefas.
-- Cada tarefa deve ter um status e prioridade visíveis.
-- Deve ser possível filtrar e visualizar tarefas por status.
-
-### 1.2. Detalhes da Tarefa
-
-- Ao abrir uma tarefa, deve ser exibido um modal com:
-  - Edição dos dados da tarefa.
-  - Comentários (com anexos).
-  - Abas para Documentação (casos de teste) e Bugs.
-  - Botão para excluir a tarefa.
-
-### 1.3. Comentários
-
-- Usuários podem adicionar comentários em tarefas.
-- Comentários podem ter anexos (arquivos).
-- Deve ser possível editar e excluir comentários.
-
-### 1.4. Documentação de Casos de Teste
-
-- Cada tarefa pode ter múltiplos casos de teste documentados.
-- Casos de teste possuem descrição e podem ser editados/excluídos.
-
-### 1.5. Gestão de Bugs
-
-- Cada tarefa pode ter múltiplos bugs associados.
-- Bugs possuem título, descrição, prioridade e status.
-- Deve ser possível adicionar, editar e excluir bugs.
-- É possível anexar evidências (imagens ou vídeos) a bugs.
-
-### 1.6. Evidências
-
-- Usuários podem anexar evidências (imagens/vídeos) a bugs.
-- Evidências são exibidas no modal do bug.
-
-### 1.7. Dashboard e Métricas
-
-- O sistema possui um dashboard com:
-  - Percentual de casos de teste executados.
-  - Quantidade de bugs abertos/fechados.
-  - Quantidade de tarefas concluídas/total.
-  - Gráfico burndown simples (tarefas concluídas vs. pendentes).
-
-### 1.8. Sprint e Contagem Regressiva
-
-- Usuário pode definir a data de fim da sprint.
-- O sistema exibe a contagem regressiva de dias restantes.
-
-### 1.9. Modais de Confirmação e Sucesso
-
-- Modais para confirmação de exclusão de tarefas.
-- Modais para sucesso ao adicionar evidências.
-
-### 1.10. Responsividade e Acessibilidade
-
-- O sistema deve ser responsivo para uso em desktop e mobile.
-- Deve utilizar elementos semânticos e acessíveis.
+| Código    | Funcionalidade                                         | Descrição                                                                                   |
+|-----------|--------------------------------------------------------|---------------------------------------------------------------------------------------------|
+| REQ-001   | Report de Bugs                                         | Permitir o registro, edição, exclusão e visualização de bugs associados a tarefas, incluindo anexos de evidências. |
+| REQ-002   | Kanban com Drag & Drop e WIP                           | Permitir criar, editar, excluir e mover tarefas entre colunas do Kanban via drag & drop, com limite WIP. |
+| REQ-003   | Edição de Tarefas                                      | Permitir editar todos os campos de uma tarefa já criada.                                    |
+| REQ-004   | Comentários com Anexos                                 | Permitir adicionar, editar, excluir e anexar arquivos em comentários de tarefas.            |
+| REQ-005   | Casos de Teste                                         | Permitir documentar, editar e excluir casos de teste vinculados a tarefas.                  |
+| REQ-006   | Evidências                                             | Permitir anexar imagens/vídeos como evidências a bugs, exibindo-as no modal do bug.         |
+| REQ-007   | Dashboard                                              | Exibir métricas de progresso, bugs, tarefas e burndown em um dashboard visual.              |
+| REQ-008   | Sprint e Countdown                                     | Permitir definir a data de fim da sprint e exibir a contagem regressiva de dias.            |
+| REQ-009   | Boas‑vindas                                            | Exibir modal de boas-vindas na primeira visita do usuário.                                  |
+| REQ-010   | IDs de Tarefas                                         | Exibir IDs únicos e sequenciais em cada tarefa.                                             |
+| REQ-011   | Seleção de Bug para Evidências                         | Permitir selecionar o bug ao qual as evidências serão anexadas.                             |
+| REQ-012   | Confirmação de Exclusão                                | Exibir modal de confirmação ao excluir tarefas.                                             |
+| REQ-013   | Sucesso ao Salvar Evidências                           | Exibir modal de sucesso ao salvar evidências em um bug.                                     |
+| REQ-014   | Edição de Caso de Teste                                | Permitir editar casos de teste já cadastrados.                                              |
+| REQ-015   | Edição de Bug                                          | Permitir editar bugs já cadastrados.                                                        |
+| REQ-016   | Edição de Comentário                                   | Permitir editar comentários já cadastrados.                                                 |
+| REQ-017   | Atalhos e Interações                                   | Oferecer atalhos e dicas rápidas para navegação e ações.                                    |
+| REQ-018   | Responsividade e Acessibilidade                        | Garantir uso em desktop/mobile e acessibilidade por teclado/leitores de tela.               |
 
 ---
 
 ## 2. Requisitos Não Funcionais
 
-- O sistema deve ser desenvolvido em **HTML, CSS e JavaScript puro**.
-- O layout deve ser moderno, limpo e agradável.
-- O código deve ser organizado, com separação clara entre estrutura, estilo e lógica.
-- O sistema deve ser fácil de usar, com feedback visual para ações do usuário.
-- O sistema deve ser facilmente extensível para novas funcionalidades.
+| Código    | Descrição                                                                                   |
+|-----------|---------------------------------------------------------------------------------------------|
+| RNF-001   | O sistema deve ser desenvolvido em HTML, CSS e JavaScript puro.                             |
+| RNF-002   | O layout deve ser moderno, limpo e agradável.                                               |
+| RNF-003   | O código deve ser organizado, com separação clara entre estrutura, estilo e lógica.         |
+| RNF-004   | O sistema deve ser fácil de usar, com feedback visual para ações do usuário.                |
+| RNF-005   | O sistema deve ser facilmente extensível para novas funcionalidades.                        |
 
 ---
 
 ## 3. Requisitos de Interface
 
-- **Header:** Exibe logo, nome do sistema, controles de sprint e botão para dashboard.
-- **Toolbar:** Formulário para adicionar nova tarefa.
-- **Kanban:** Quadro com colunas e cartões de tarefa.
-- **Modais:** Para detalhes de tarefa, dashboard, edição de bugs, comentários, evidências, confirmação e boas-vindas.
-- **Footer:** Informações sobre o sistema e atalhos.
+| Código    | Descrição                                                                                   |
+|-----------|---------------------------------------------------------------------------------------------|
+| RI-001    | Header: Exibe logo, nome do sistema, controles de sprint e botão para dashboard.            |
+| RI-002    | Toolbar: Formulário para adicionar nova tarefa.                                             |
+| RI-003    | Kanban: Quadro com colunas e cartões de tarefa.                                             |
+| RI-004    | Modais: Para detalhes de tarefa, dashboard, edição de bugs, comentários, evidências, confirmação e boas-vindas. |
+| RI-005    | Footer: Informações sobre o sistema e atalhos.                                              |
 
 ---
 
-## 4. Requisitos de Segurança
+## 4. Requisitos de Usabilidade
 
-- O sistema não armazena dados sensíveis.
-- Os arquivos anexados são apenas para visualização local (não há upload para servidor).
+| Código    | Descrição                                                                                   |
+|-----------|---------------------------------------------------------------------------------------------|
+| RU-001    | Dicas rápidas e atalhos visíveis para o usuário.                                            |
+| RU-002    | Feedback visual em todas as ações (adição, edição, exclusão).                               |
+| RU-003    | Navegação intuitiva entre tarefas, bugs, casos de teste e dashboard.                        |
 
 ---
 
-## 5. Requisitos de Usabilidade
+## 5. Requisitos de Segurança
 
-- Dicas rápidas e atalhos visíveis para o usuário.
-- Feedback visual em todas as ações (adição, edição, exclusão).
-- Navegação intuitiva entre tarefas, bugs, casos de teste e dashboard.
-
-
+| Código    | Descrição                                                                                   |
+|-----------|---------------------------------------------------------------------------------------------|
+| RS-001    | O sistema não armazena dados sensíveis.                                                     |
+| RS-002    | Os arquivos anexados são apenas para visualização local (não há upload para servidor).      |

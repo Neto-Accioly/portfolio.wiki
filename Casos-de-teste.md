@@ -4,12 +4,12 @@ Baseado na ISO-29119-3.
 
 ---
 
-## CT01 – Criar Tarefa no Jiraiya
+## CT01 – Criar Tarefa no Kanban
 
 **ID:** CT01  
-**Título do cenário de teste:** Validar a criação de uma nova tarefa no Jiraiya  
+**Título do cenário de teste:** Validar a criação de uma nova tarefa no Kanban  
+**Rastreabilidade:** REQ-002 — Funcionalidade: Kanban com Drag & Drop e WIP  
 **Prioridade:** Alta  
-**Rastreabilidade:** RF01 – O usuário deve poder criar uma nova tarefa informando título, descrição, prioridade e tipo.
 
 **Pré-Condições:**  
 - Usuário acessa o Jiraiya.
@@ -35,12 +35,11 @@ Baseado na ISO-29119-3.
 
 **ID:** CT02  
 **Título do cenário de teste:** Validar a edição de uma tarefa existente  
+**Rastreabilidade:** REQ-003 — Funcionalidade: Edição de Tarefas  
 **Prioridade:** Alta  
-**Rastreabilidade:** RF03 – O usuário deve poder editar tarefas existentes.
 
 **Pré-Condições:**  
 - Tarefa já cadastrada no Kanban.
-- Usuário visualiza o card da tarefa.
 
 **Passos:**
 
@@ -59,8 +58,8 @@ Baseado na ISO-29119-3.
 
 **ID:** CT03  
 **Título do cenário de teste:** Validar a exclusão de uma tarefa  
+**Rastreabilidade:** REQ-012 — Funcionalidade: Confirmação de Exclusão  
 **Prioridade:** Alta  
-**Rastreabilidade:** RF03 – O usuário deve poder excluir tarefas existentes.
 
 **Pré-Condições:**  
 - Tarefa já cadastrada no Kanban.
@@ -81,8 +80,8 @@ Baseado na ISO-29119-3.
 
 **ID:** CT04  
 **Título do cenário de teste:** Validar movimentação de tarefa entre colunas do Kanban  
+**Rastreabilidade:** REQ-002 — Funcionalidade: Kanban com Drag & Drop e WIP  
 **Prioridade:** Alta  
-**Rastreabilidade:** RF02 – O usuário deve poder mover tarefas entre colunas do Kanban.
 
 **Pré-Condições:**  
 - Tarefa cadastrada no Kanban.
@@ -103,11 +102,11 @@ Baseado na ISO-29119-3.
 
 **ID:** CT05  
 **Título do cenário de teste:** Validar a adição de comentário (com e sem anexo) em uma tarefa  
+**Rastreabilidade:** REQ-004 — Funcionalidade: Comentários com Anexos  
 **Prioridade:** Média  
-**Rastreabilidade:** RF06 e RF07 – O modal deve permitir adicionar comentários e anexar arquivos.
 
 **Pré-Condições:**  
-- Usuário acessa o modal de detalhes de uma tarefa existente (duplo clique no card ou menu "Editar").
+- Usuário acessa o modal de detalhes de uma tarefa existente.
 - Área de comentários está disponível no modal.
 
 **Passos:**
@@ -128,8 +127,8 @@ Baseado na ISO-29119-3.
 
 **ID:** CT06  
 **Título do cenário de teste:** Validar a edição de um comentário em uma tarefa  
+**Rastreabilidade:** REQ-016 — Funcionalidade: Edição de Comentário  
 **Prioridade:** Média  
-**Rastreabilidade:** RF06 – O modal deve permitir editar comentários.
 
 **Pré-Condições:**  
 - Comentário já cadastrado em uma tarefa.
@@ -150,8 +149,8 @@ Baseado na ISO-29119-3.
 
 **ID:** CT07  
 **Título do cenário de teste:** Validar a exclusão de um comentário em uma tarefa  
+**Rastreabilidade:** REQ-004 — Funcionalidade: Comentários com Anexos  
 **Prioridade:** Média  
-**Rastreabilidade:** RF06 – O modal deve permitir excluir comentários.
 
 **Pré-Condições:**  
 - Comentário já cadastrado em uma tarefa.
@@ -171,8 +170,8 @@ Baseado na ISO-29119-3.
 
 **ID:** CT08  
 **Título do cenário de teste:** Validar a adição de caso de teste em uma tarefa  
+**Rastreabilidade:** REQ-005 — Funcionalidade: Casos de Teste  
 **Prioridade:** Alta  
-**Rastreabilidade:** RF08 – O usuário deve poder adicionar casos de teste para cada tarefa.
 
 **Pré-Condições:**  
 - Usuário acessa o modal de detalhes da tarefa.
@@ -195,8 +194,8 @@ Baseado na ISO-29119-3.
 
 **ID:** CT09  
 **Título do cenário de teste:** Validar a edição de um caso de teste  
+**Rastreabilidade:** REQ-014 — Funcionalidade: Edição de Caso de Teste  
 **Prioridade:** Média  
-**Rastreabilidade:** RF08 – O usuário deve poder editar casos de teste.
 
 **Pré-Condições:**  
 - Caso de teste já cadastrado em uma tarefa.
@@ -217,8 +216,8 @@ Baseado na ISO-29119-3.
 
 **ID:** CT10  
 **Título do cenário de teste:** Validar a exclusão de um caso de teste  
+**Rastreabilidade:** REQ-005 — Funcionalidade: Casos de Teste  
 **Prioridade:** Média  
-**Rastreabilidade:** RF08 – O usuário deve poder excluir casos de teste.
 
 **Pré-Condições:**  
 - Caso de teste já cadastrado em uma tarefa.
@@ -238,8 +237,8 @@ Baseado na ISO-29119-3.
 
 **ID:** CT11  
 **Título do cenário de teste:** Validar a criação de um bug associado a uma tarefa com evidência  
+**Rastreabilidade:** REQ-001 — Funcionalidade: Report de Bugs; REQ-006 — Funcionalidade: Evidências  
 **Prioridade:** Alta  
-**Rastreabilidade:** RF10, RF11 e RF12 – O usuário deve poder adicionar bugs com título, descrição, prioridade, status e evidências.
 
 **Pré-Condições:**  
 - Usuário acessa o modal de detalhes da tarefa.
@@ -264,8 +263,8 @@ Baseado na ISO-29119-3.
 
 **ID:** CT12  
 **Título do cenário de teste:** Validar a edição de um bug  
+**Rastreabilidade:** REQ-015 — Funcionalidade: Edição de Bug  
 **Prioridade:** Média  
-**Rastreabilidade:** RF10, RF11 – O usuário deve poder editar bugs.
 
 **Pré-Condições:**  
 - Bug já cadastrado em uma tarefa.
@@ -286,8 +285,8 @@ Baseado na ISO-29119-3.
 
 **ID:** CT13  
 **Título do cenário de teste:** Validar a exclusão de um bug  
+**Rastreabilidade:** REQ-001 — Funcionalidade: Report de Bugs  
 **Prioridade:** Média  
-**Rastreabilidade:** RF10, RF11 – O usuário deve poder excluir bugs.
 
 **Pré-Condições:**  
 - Bug já cadastrado em uma tarefa.
@@ -307,8 +306,8 @@ Baseado na ISO-29119-3.
 
 **ID:** CT14  
 **Título do cenário de teste:** Validar a adição de evidência a um bug  
+**Rastreabilidade:** REQ-011 — Funcionalidade: Seleção de Bug para Evidências; REQ-006 — Funcionalidade: Evidências  
 **Prioridade:** Média  
-**Rastreabilidade:** RF12 – O usuário deve poder anexar evidências a bugs.
 
 **Pré-Condições:**  
 - Bug já cadastrado em uma tarefa.
@@ -330,8 +329,8 @@ Baseado na ISO-29119-3.
 
 **ID:** CT15  
 **Título do cenário de teste:** Validar a visualização do dashboard de métricas  
+**Rastreabilidade:** REQ-007 — Funcionalidade: Dashboard  
 **Prioridade:** Média  
-**Rastreabilidade:** RF13, RF14 – O sistema deve exibir dashboard com métricas e burndown.
 
 **Pré-Condições:**  
 - Tarefas, bugs e casos de teste cadastrados no sistema.
@@ -353,8 +352,8 @@ Baseado na ISO-29119-3.
 
 **ID:** CT16  
 **Título do cenário de teste:** Validar definição da data de fim da sprint  
+**Rastreabilidade:** REQ-008 — Funcionalidade: Sprint e Countdown  
 **Prioridade:** Média  
-**Rastreabilidade:** RF15, RF16 – O usuário deve poder definir a data de fim da sprint e visualizar contagem regressiva.
 
 **Pré-Condições:**  
 - Campo de data de fim da sprint disponível no topo da tela.
@@ -375,8 +374,8 @@ Baseado na ISO-29119-3.
 
 **ID:** CT17  
 **Título do cenário de teste:** Validar exibição do modal de boas-vindas na primeira visita  
+**Rastreabilidade:** REQ-009 — Funcionalidade: Boas‑vindas  
 **Prioridade:** Baixa  
-**Rastreabilidade:** RF18 – O sistema deve exibir modal de boas-vindas na primeira visita.
 
 **Pré-Condições:**  
 - Usuário acessa o sistema pela primeira vez (sem dados salvos/localStorage).
@@ -393,36 +392,34 @@ Baseado na ISO-29119-3.
 
 ---
 
-## Casos de Teste Não-Funcionais
+## CT18 – IDs de Tarefas
 
-### CT-NF01 – Performance (Kanban com múltiplas tarefas)
-
-**ID:** CT-NF01  
-**Título do cenário de teste:** Validar performance do Kanban com 100+ tarefas  
-**Prioridade:** Alta  
-**Rastreabilidade:** Requisito Não Funcional – O sistema deve manter fluidez em operações com muitas tarefas.
+**ID:** CT18  
+**Título do cenário de teste:** Validar exibição e unicidade dos IDs das tarefas  
+**Rastreabilidade:** REQ-010 — Funcionalidade: IDs de Tarefas  
+**Prioridade:** Média  
 
 **Pré-Condições:**  
-- Usuário possui mais de 100 tarefas registradas no Kanban.
+- Tarefas cadastradas no Kanban.
 
 **Passos:**
 
-| Ação                                          | Resultado Esperado                                  |
-|-----------------------------------------------|----------------------------------------------------|
-| Passo 1: Arrastar tarefa entre colunas        | Movimentação ocorre sem travamentos perceptíveis    |
-| Passo 2: Rolagem no quadro Kanban             | Resposta imediata e fluida                          |
+| Ação                                                                 | Resultado Esperado                                                     |
+|----------------------------------------------------------------------|------------------------------------------------------------------------|
+| Passo 1: Criar múltiplas tarefas                                     | Cada tarefa recebe um ID único e sequencial                            |
+| Passo 2: Visualizar o ID no card da tarefa                           | ID exibido de forma clara no card                                      |
 
 **Pós-Condições:**  
-- Sistema mantém estabilidade e usabilidade mesmo em cenários de carga alta.
+- IDs únicos e visíveis em todas as tarefas.
 
 ---
 
-### CT-NF02 – Responsividade
+## CT19 – Responsividade e Acessibilidade
 
-**ID:** CT-NF02  
-**Título do cenário de teste:** Validar responsividade do sistema em diferentes dispositivos  
-**Prioridade:** Média  
-**Rastreabilidade:** RF19 – O sistema deve ser responsivo para desktop e mobile.
+**ID:** CT19  
+**Título do cenário de teste:** Validar responsividade e acessibilidade do sistema  
+**Rastreabilidade:** REQ-018 — Funcionalidade: Responsividade e Acessibilidade  
+**Prioridade:** Alta  
 
 **Pré-Condições:**  
 - Acesso à aplicação via diferentes resoluções (1920x1080, 1024x768, 360x640).
@@ -434,10 +431,9 @@ Baseado na ISO-29119-3.
 | Passo 1: Abrir sistema em desktop     | Layout exibido corretamente com todas as colunas Kanban visíveis |
 | Passo 2: Abrir sistema em tablet      | Layout adaptado, preservando usabilidade           |
 | Passo 3: Abrir sistema em mobile      | Layout responsivo, colunas Kanban acessíveis via scroll horizontal |
+| Passo 4: Navegar usando teclado e leitores de tela | Elementos acessíveis e navegação sem mouse         |
 
 **Pós-Condições:**  
-- Sistema acessível e usável em qualquer dispositivo.
+- Sistema acessível e usável em qualquer dispositivo e por qualquer usuário.
 
 ---
-
-📌 **Fonte:** Material adaptado a partir do curso *Modelagem, Documentação e Execução de Testes* com Júlio de Lima – [juliodelima.com.br](https://juliodelima.com.br)

@@ -1,32 +1,33 @@
 # Casos de Teste – Projeto Jiraiya
 
-Baseado na ISO-29119-3.  
+Baseado na ISO-29119-3.
 
 ---
 
-## CT01 – Criar Tarefa no Jiraya
+## CT01 – Criar Tarefa no Jiraiya
 
 **ID:** CT01  
-**Título:** Validar a criação de uma nova tarefa no Jiraya
+**Título:** Validar a criação de uma nova tarefa no Jiraiya  
 **Prioridade:** Alta  
-**Rastreabilidade:** RF01 – O usuário deve poder criar uma nova tarefa informando título, descrição, prioridade e tipo.  
+**Rastreabilidade:** RF01 – O usuário deve poder criar uma nova tarefa informando título, descrição, prioridade e tipo.
 
 **Pré-Condições:**  
-- Usuário acessa o Jiraya.  
-- Os campos " Título", "descrição", "tipo" e "prioridade" estão disponíveis para criação de uma tarefa.  
+- Usuário acessa o Jiraiya.
+- O formulário "Nova Tarefa" está visível na parte superior da tela, contendo os campos "Título", "Descrição", "Prioridade" e "Tipo".
 
-**Passos:**  
+**Passos:**
+
 | Ação                                                                 | Resultado Esperado                                                     |
 |----------------------------------------------------------------------|------------------------------------------------------------------------|
-| Passo 1: Clicar no campo "Título", preenchendo com o título da tarefa | A informação inserida está visível                                     |
-| Passo 2: Clicar no campo "Descrição", preenchendo o campo com a informação | A informação inserida está visível                                |
-| Passo 3: Clicar no campo "Prioridade"                                | São exibidas as opções "Baixa, Média e Alta" para escolha              |
-| Passo 4: Clicar em "Adicionar ao Backlog"                            | A tarefa criada é exibida na coluna "Backlog"                          |
-       
+| Passo 1: Preencher o campo "Título" com o nome da tarefa             | O texto digitado aparece no campo                                      |
+| Passo 2: Preencher o campo "Descrição" com detalhes da tarefa        | O texto digitado aparece no campo                                      |
+| Passo 3: Selecionar a "Prioridade" desejada                          | Opções "Alta", "Média" e "Baixa" são exibidas e podem ser escolhidas   |
+| Passo 4: Selecionar o "Tipo" desejado                                | Opções "Feature", "Bug" e "Melhoria" são exibidas e podem ser escolhidas|
+| Passo 5: Clicar em "Adicionar ao Backlog"                            | A tarefa criada aparece na coluna "Backlog" do Kanban                  |
 
 **Pós-Condições:**  
-- Tarefa registrada e visível no Kanban.  
-- Status inicial definido como *Backlog*.  
+- Tarefa registrada e visível na coluna "Backlog" do Kanban.
+- Status inicial definido como *Backlog*.
 
 ---
 
@@ -35,22 +36,23 @@ Baseado na ISO-29119-3.
 **ID:** CT02  
 **Título:** Validar a adição de comentário (com e sem anexo) em uma tarefa  
 **Prioridade:** Média  
-**Rastreabilidade:** RF06 e RF07 – O modal deve permitir adicionar comentários e anexar arquivos.  
+**Rastreabilidade:** RF06 e RF07 – O modal deve permitir adicionar comentários e anexar arquivos.
 
 **Pré-Condições:**  
-- Usuário acessa o modal de detalhes de uma tarefa existente.  
-- Área de comentários está disponível.  
+- Usuário acessa o modal de detalhes de uma tarefa existente (duplo clique no card ou menu "Editar").
+- Área de comentários está disponível no modal.
 
-**Passos:**  
+**Passos:**
+
 | Ação                                                                 | Resultado Esperado                                                     |
 |----------------------------------------------------------------------|------------------------------------------------------------------------|
-| Passo 1: Clicar na tarefa, abrindo o modal de detalhes                  | Modal exibido com campo de comentários visível                          |
-| Passo 2: Inserir texto no campo de comentário e clicar em "Adicionar"| Comentário listado imediatamente acima do campo comentários da tarefa                     |
-| Passo 3: Repetir processo anexando imagem/vídeo junto ao comentário  | Comentário exibido com link/preview para o arquivo anexo               |
+| Passo 1: No modal da tarefa, localizar a seção "Comentários"         | Campo de texto e botão "Adicionar" visíveis                            |
+| Passo 2: Digitar um comentário e clicar em "Adicionar"               | Comentário aparece imediatamente na lista de comentários da tarefa      |
+| Passo 3: Repetir o processo anexando um arquivo (imagem/vídeo)       | Comentário aparece com link ou preview do anexo                        |
 
 **Pós-Condições:**  
-- Comentário armazenado e visível na lista de comentários da tarefa.  
-- Anexo disponível apenas para visualização local.  
+- Comentário armazenado e visível na lista de comentários da tarefa.
+- Anexo disponível para visualização local.
 
 ---
 
@@ -59,68 +61,72 @@ Baseado na ISO-29119-3.
 **ID:** CT03  
 **Título:** Validar a criação de um bug associado a uma tarefa com evidência  
 **Prioridade:** Alta  
-**Rastreabilidade:** RF10, RF11 e RF12 – O usuário deve poder adicionar bugs com título, descrição, prioridade, status e evidências.  
+**Rastreabilidade:** RF10, RF11 e RF12 – O usuário deve poder adicionar bugs com título, descrição, prioridade, status e evidências.
 
 **Pré-Condições:**  
-- Usuário acessa o modal de detalhes da tarefa.  
-- Aba de *Bugs* está disponível.  
+- Usuário acessa o modal de detalhes da tarefa.
+- Aba "Bugs" está disponível no modal.
 
-**Passos:**  
+**Passos:**
+
 | Ação                                                                 | Resultado Esperado                                                     |
 |----------------------------------------------------------------------|------------------------------------------------------------------------|
-| Passo 1: Acessar aba *Bugs* dentro do modal de uma tarefa            | Aba exibida com lista de bugs (quando houver)                         |
-| Passo 2: Clicar em "Adicionar Bug"                                   | Formulário de novo bug exibido                                         |
-| Passo 3: Preencher título, descrição, prioridade e status            | Dados inseridos corretamente                                           |
-| Passo 4: Anexar evidência (imagem ou vídeo)                          | Evidência carregada com sucesso e exibida como preview                 |
-| Passo 5: Clicar em "Salvar"                                          | Bug criado e listado na aba, exibindo todos os campos e a evidência    |
+| Passo 1: No modal da tarefa, clicar na aba "Bugs"                    | Aba exibida com lista de bugs (se houver) e formulário de novo bug     |
+| Passo 2: Preencher título, descrição, prioridade e status do bug     | Dados inseridos corretamente nos campos correspondentes                |
+| Passo 3: (Opcional) Clicar em "📎 Adicionar Evidências" e anexar arquivo(s) | Evidências carregadas e exibidas como preview                          |
+| Passo 4: Clicar em "Adicionar Bug"                                   | Bug criado e listado na aba, exibindo todos os campos e evidências     |
 
 **Pós-Condições:**  
-- Bug armazenado e associado à tarefa.  
-- Evidência vinculada corretamente ao bug.  
+- Bug armazenado e associado à tarefa.
+- Evidência vinculada corretamente ao bug.
 
 ---
 
 ## Casos de Teste Não-Funcionais
 
 ### CT-NF01 – Performance (Kanban com múltiplas tarefas)
+
 **ID:** CT-NF01  
 **Título:** Validar performance do Kanban com 100+ tarefas  
 **Prioridade:** Alta  
-**Rastreabilidade:** Requisito Não Funcional – O sistema deve manter fluidez em operações com muitas tarefas.  
+**Rastreabilidade:** Requisito Não Funcional – O sistema deve manter fluidez em operações com muitas tarefas.
 
 **Pré-Condições:**  
-- Usuário com mais de 100 tarefas registradas no Kanban.  
+- Usuário possui mais de 100 tarefas registradas no Kanban.
 
-**Passos:**  
+**Passos:**
+
 | Ação                                          | Resultado Esperado                                  |
 |-----------------------------------------------|----------------------------------------------------|
-| Passo 1: Arrastar tarefa entre colunas        | Movimentação sem travamentos perceptíveis          |
-| Passo 2: Rolagem no quadro Kanban             | Resposta imediata e fluida                         |
+| Passo 1: Arrastar tarefa entre colunas        | Movimentação ocorre sem travamentos perceptíveis    |
+| Passo 2: Rolagem no quadro Kanban             | Resposta imediata e fluida                          |
 
 **Pós-Condições:**  
-- Sistema mantém estabilidade e usabilidade mesmo em cenários de carga alta.  
+- Sistema mantém estabilidade e usabilidade mesmo em cenários de carga alta.
 
 ---
 
 ### CT-NF02 – Responsividade
+
 **ID:** CT-NF02  
 **Título:** Validar responsividade do sistema em diferentes dispositivos  
 **Prioridade:** Média  
-**Rastreabilidade:** RF19 – O sistema deve ser responsivo para desktop e mobile.  
+**Rastreabilidade:** RF19 – O sistema deve ser responsivo para desktop e mobile.
 
 **Pré-Condições:**  
-- Acesso à aplicação via diferentes resoluções (1920x1080, 1024x768, 360x640).  
+- Acesso à aplicação via diferentes resoluções (1920x1080, 1024x768, 360x640).
 
-**Passos:**  
+**Passos:**
+
 | Ação                                  | Resultado Esperado                                  |
 |---------------------------------------|----------------------------------------------------|
-| Passo 1: Abrir sistema em desktop     | Layout exibido corretamente com colunas Kanban visíveis |
+| Passo 1: Abrir sistema em desktop     | Layout exibido corretamente com todas as colunas Kanban visíveis |
 | Passo 2: Abrir sistema em tablet      | Layout adaptado, preservando usabilidade           |
-| Passo 3: Abrir sistema em mobile      | Layout responsivo, colunas Kanban acessíveis via scroll |
+| Passo 3: Abrir sistema em mobile      | Layout responsivo, colunas Kanban acessíveis via scroll horizontal |
 
 **Pós-Condições:**  
-- Sistema acessível e usável em qualquer dispositivo.  
+- Sistema acessível e usável em qualquer dispositivo.
 
 ---
 
-📌 **Fonte:** Material adaptado a partir do curso *Modelagem, Documentação e Execução de Testes* com Júlio de Lima – [juliodelima.com.br](https://juliodelima.com.br)  
+📌 **Fonte:** Material adaptado a partir do curso *Modelagem, Documentação e Execução de Testes* com Júlio de Lima –

@@ -4,10 +4,10 @@ Baseado na ISO-29119-3.
 
 ---
 
-## CT01 – Criar Tarefa no Kanban
+## CT01 – Criar Tarefa no Kanban do Jiraiya
 
 **ID:** CT01  
-**Título do cenário de teste:** Validar a criação de uma nova tarefa no Kanban  
+**Título do cenário de teste:** Validar a criação de uma nova tarefa no Kanban do Jiraiya 
 **Rastreabilidade:** REQ-002 — Funcionalidade: Kanban com Drag & Drop e WIP  
 **Prioridade:** Alta  
 

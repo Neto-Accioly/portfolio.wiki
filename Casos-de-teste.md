@@ -7,7 +7,7 @@ Baseado na ISO-29119-3.
 ## CT01 – Criar Tarefa no Jiraiya
 
 **ID:** CT01  
-**Título:** Validar a criação de uma nova tarefa no Jiraiya  
+**Título do cenário de teste:** Validar a criação de uma nova tarefa no Jiraiya  
 **Prioridade:** Alta  
 **Rastreabilidade:** RF01 – O usuário deve poder criar uma nova tarefa informando título, descrição, prioridade e tipo.
 
@@ -34,7 +34,7 @@ Baseado na ISO-29119-3.
 ## CT02 – Adicionar Comentário em uma Tarefa
 
 **ID:** CT02  
-**Título:** Validar a adição de comentário (com e sem anexo) em uma tarefa  
+**Título do cenário de teste:** Validar a adição de comentário (com e sem anexo) em uma tarefa  
 **Prioridade:** Média  
 **Rastreabilidade:** RF06 e RF07 – O modal deve permitir adicionar comentários e anexar arquivos.
 
@@ -59,7 +59,7 @@ Baseado na ISO-29119-3.
 ## CT03 – Criar Bug com Evidência
 
 **ID:** CT03  
-**Título:** Validar a criação de um bug associado a uma tarefa com evidência  
+**Título do cenário de teste:** Validar a criação de um bug associado a uma tarefa com evidência  
 **Prioridade:** Alta  
 **Rastreabilidade:** RF10, RF11 e RF12 – O usuário deve poder adicionar bugs com título, descrição, prioridade, status e evidências.
 
@@ -87,7 +87,7 @@ Baseado na ISO-29119-3.
 ### CT-NF01 – Performance (Kanban com múltiplas tarefas)
 
 **ID:** CT-NF01  
-**Título:** Validar performance do Kanban com 100+ tarefas  
+**Título do cenário de teste:** Validar performance do Kanban com 100+ tarefas  
 **Prioridade:** Alta  
 **Rastreabilidade:** Requisito Não Funcional – O sistema deve manter fluidez em operações com muitas tarefas.
 
@@ -109,7 +109,7 @@ Baseado na ISO-29119-3.
 ### CT-NF02 – Responsividade
 
 **ID:** CT-NF02  
-**Título:** Validar responsividade do sistema em diferentes dispositivos  
+**Título do cenário de teste:** Validar responsividade do sistema em diferentes dispositivos  
 **Prioridade:** Média  
 **Rastreabilidade:** RF19 – O sistema deve ser responsivo para desktop e mobile.
 

@@ -1,6 +1,5 @@
 # Plano e Estratégia de Testes – Projeto Jiraiya
 
-Baseado na ISO-29119-3.  
 
 ---
 

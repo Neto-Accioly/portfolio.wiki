@@ -1,127 +1,133 @@
-Baseado na ISO-29119-3. 
+# Plano e Estratégia de Testes – Projeto Jiraiya
+
+Baseado na ISO-29119-3.
 
 ---
 
 ## 1. Épico e Estimativa Geral de Esforço em Testes
-O **épico** deste ciclo é validar as principais funcionalidades do sistema **Jiraiya**, garantindo a qualidade da gestão de tarefas (Kanban), documentação de casos de teste, controle de bugs, evidências e dashboard de métricas.  
 
-**Estimativa Geral de Esforço:** Alto, considerando múltiplas camadas (frontend, backend, usabilidade e integração).
+O **épico** deste ciclo é validar as principais funcionalidades do sistema **Jiraiya**, garantindo a qualidade da gestão de tarefas (Kanban), documentação de casos de teste, controle de bugs, evidências e dashboard de métricas.
+
+**Estimativa Geral de Esforço:** Alto, considerando múltiplas camadas (frontend, usabilidade e integração).
 
 ---
 
-## 2. User Stories e Estimativa de Esforço em Testes
+## 2. User Stories, Requisitos e Estimativa de Esforço em Testes
 
-| Código | Descrição                                                      | Esforço |
-|--------|----------------------------------------------------------------|---------|
-| US01   | Criar Tarefa no Kanban                                         | Médio   |
-| US02   | Mover Tarefa entre Colunas                                     | Médio   |
-| US03   | Editar/Excluir Tarefa                                          | Médio   |
-| US04   | Visualizar Detalhes da Tarefa em Modal                         | Médio   |
-| US05   | Adicionar Comentário com/sem anexo                             | Médio   |
-| US06   | Editar/Excluir Comentário                                      | Médio   |
-| US07   | Adicionar Caso de Teste em uma Tarefa                          | Alto    |
-| US08   | Editar/Excluir Caso de Teste                                   | Médio   |
-| US09   | Adicionar Bug a uma Tarefa                                     | Alto    |
-| US10   | Editar/Excluir Bug                                             | Médio   |
-| US11   | Anexar Evidência (imagem/vídeo) a Bug                          | Alto    |
-| US12   | Visualizar Dashboard com métricas                              | Médio   |
-| US13   | Visualizar Gráfico Burndown                                    | Médio   |
-| US14   | Definir Data de Fim da Sprint                                  | Baixo   |
-| US15   | Exibir Contagem Regressiva da Sprint                           | Médio   |
-| US16   | Exibir Modal de Confirmação de Exclusão                        | Baixo   |
-| US17   | Exibir Modal de Sucesso em Operações                           | Baixo   |
-| US18   | Exibir Modal de Boas-Vindas                                    | Baixo   |
-| US19   | Responsividade em diferentes dispositivos (Desktop/Mobile)     | Alto    |
-| US20   | Garantir Acessibilidade (elementos semânticos e atalhos)       | Alto    |
+| Código   | User Story / Funcionalidade                           | Requisito Relacionado | Esforço |
+|----------|-------------------------------------------------------|-----------------------|---------|
+| US01     | Criar Tarefa no Kanban                                | REQ-002               | Médio   |
+| US02     | Mover Tarefa entre Colunas                            | REQ-002               | Médio   |
+| US03     | Editar/Excluir Tarefa                                 | REQ-003, REQ-012      | Médio   |
+| US04     | Visualizar Detalhes da Tarefa em Modal                | REQ-002, REQ-003      | Médio   |
+| US05     | Adicionar Comentário com/sem anexo                    | REQ-004               | Médio   |
+| US06     | Editar/Excluir Comentário                             | REQ-016, REQ-004      | Médio   |
+| US07     | Adicionar Caso de Teste em uma Tarefa                 | REQ-005               | Alto    |
+| US08     | Editar/Excluir Caso de Teste                          | REQ-014, REQ-005      | Médio   |
+| US09     | Adicionar Bug a uma Tarefa                            | REQ-001, REQ-006      | Alto    |
+| US10     | Editar/Excluir Bug                                    | REQ-015, REQ-001      | Médio   |
+| US11     | Anexar Evidência (imagem/vídeo) a Bug                 | REQ-011, REQ-006      | Alto    |
+| US12     | Visualizar Dashboard com métricas                     | REQ-007               | Médio   |
+| US13     | Visualizar Gráfico Burndown                           | REQ-007               | Médio   |
+| US14     | Definir Data de Fim da Sprint                         | REQ-008               | Baixo   |
+| US15     | Exibir Contagem Regressiva da Sprint                  | REQ-008               | Médio   |
+| US16     | Exibir Modal de Confirmação de Exclusão               | REQ-012               | Baixo   |
+| US17     | Exibir Modal de Sucesso em Operações                  | REQ-013               | Baixo   |
+| US18     | Exibir Modal de Boas-Vindas                           | REQ-009               | Baixo   |
+| US19     | Responsividade em diferentes dispositivos              | REQ-018               | Alto    |
+| US20     | Garantir Acessibilidade (elementos semânticos/atalhos)| REQ-018               | Alto    |
+| US21     | IDs de Tarefas                                        | REQ-010               | Médio   |
+| US22     | Atalhos e Interações                                  | REQ-017               | Médio   |
 
 ---
 
 ## 3. Condições de Teste e Camadas
 
-### Exemplo de Condições de Teste por User Story:
+### Exemplo de Condições de Teste por User Story
 
-#### US01 – Criar Tarefa
+#### US01 – Criar Tarefa no Kanban (REQ-002)
 | ID   | Condição                                                                 | Resultado Esperado                                                     | Camada   |
-|------|---------------------------------------------------------------------------|------------------------------------------------------------------------|----------|
-| CT01 | Usuário preenche título, descrição, prioridade e tipo em formulário       | Nova tarefa criada e exibida na coluna *Backlog*                       | Frontend |
+|------|--------------------------------------------------------------------------|------------------------------------------------------------------------|----------|
+| CT01 | Usuário preenche título, descrição, prioridade e tipo em formulário      | Nova tarefa criada e exibida na coluna *Backlog*                       | Frontend |
 
-#### US02 – Mover Tarefa
+#### US02 – Mover Tarefa entre Colunas (REQ-002)
 | ID   | Condição                                                   | Resultado Esperado                                 | Camada   |
-|------|-------------------------------------------------------------|---------------------------------------------------|----------|
-| CT02 | Usuário arrasta tarefa do *Backlog* para *Em Desenvolvimento* | Tarefa exibida na nova coluna com status atualizado | Frontend |
+|------|------------------------------------------------------------|---------------------------------------------------|----------|
+| CT04 | Usuário arrasta tarefa do *Backlog* para *Em Desenvolvimento* | Tarefa exibida na nova coluna com status atualizado | Frontend |
 
-#### US05 – Adicionar Comentário
+#### US05 – Adicionar Comentário (REQ-004)
 | ID   | Condição                                               | Resultado Esperado                          | Camada   |
-|------|---------------------------------------------------------|----------------------------------------------|----------|
+|------|--------------------------------------------------------|----------------------------------------------|----------|
 | CT05 | Usuário adiciona comentário simples                    | Comentário listado na tarefa                 | Frontend |
 | CT06 | Usuário adiciona comentário com anexo (imagem/arquivo) | Comentário listado com link/preview do anexo | Frontend |
 
-#### US07 – Adicionar Caso de Teste
+#### US07 – Adicionar Caso de Teste (REQ-005)
 | ID   | Condição                                                 | Resultado Esperado                              | Camada   |
-|------|-----------------------------------------------------------|------------------------------------------------|----------|
-| CT07 | Usuário cria caso de teste vinculado a uma tarefa         | Caso listado na aba *Casos de Teste*            | Backend + Frontend |
+|------|----------------------------------------------------------|------------------------------------------------|----------|
+| CT08 | Usuário cria caso de teste vinculado a uma tarefa         | Caso listado na aba *Casos de Teste*            | Frontend |
 
-#### US09 – Adicionar Bug
+#### US09 – Adicionar Bug (REQ-001, REQ-006)
 | ID   | Condição                                                 | Resultado Esperado                              | Camada   |
-|------|-----------------------------------------------------------|------------------------------------------------|----------|
-| CT09 | Usuário cria bug com título, descrição e prioridade       | Bug listado na aba *Bugs*                      | Backend + Frontend |
-| CT10 | Usuário anexa evidência (imagem/vídeo) a bug              | Evidência visível no modal do bug              | Backend + Frontend |
+|------|----------------------------------------------------------|------------------------------------------------|----------|
+| CT11 | Usuário cria bug com título, descrição e prioridade       | Bug listado na aba *Bugs*                       | Frontend |
+| CT14 | Usuário anexa evidência (imagem/vídeo) a bug             | Evidência visível no modal do bug               | Frontend |
 
-#### US12 – Dashboard
+#### US12 – Dashboard (REQ-007)
 | ID   | Condição                                               | Resultado Esperado                                                | Camada   |
-|------|---------------------------------------------------------|------------------------------------------------------------------|----------|
-| CT12 | Sistema possui tarefas concluídas, bugs abertos/fechados | Dashboard exibe métricas atualizadas corretamente                | Frontend |
-| CT13 | Casos de teste executados registrados                   | Dashboard mostra percentual de execução                          | Frontend |
+|------|--------------------------------------------------------|------------------------------------------------------------------|----------|
+| CT15 | Sistema possui tarefas concluídas, bugs abertos/fechados | Dashboard exibe métricas atualizadas corretamente                | Frontend |
+| CT15 | Casos de teste executados registrados                   | Dashboard mostra percentual de execução                          | Frontend |
 
-#### US14 – Definir Sprint
+#### US14 – Definir Sprint (REQ-008)
 | ID   | Condição                                      | Resultado Esperado                        | Camada   |
 |------|-----------------------------------------------|------------------------------------------|----------|
-| CT14 | Usuário define data fim sprint                | Data registrada e exibida no header       | Backend  |
-| CT15 | Sistema calcula dias restantes automaticamente | Contagem regressiva exibida corretamente | Frontend |
+| CT16 | Usuário define data fim sprint                | Data registrada e exibida no header       | Frontend |
+| CT16 | Sistema calcula dias restantes automaticamente | Contagem regressiva exibida corretamente | Frontend |
 
 ---
 
 ## 4. Missões de Teste Exploratório
-- **Missão 1:** Validar criação, movimentação, edição e exclusão de tarefas no Kanban.  
-- **Missão 2:** Explorar detalhamento da tarefa, comentários e anexos.  
-- **Missão 3:** Explorar documentação de casos de teste (criação, edição, exclusão).  
-- **Missão 4:** Explorar fluxo de bugs, incluindo evidências (imagens/vídeos).  
-- **Missão 5:** Explorar consistência das métricas do dashboard.  
-- **Missão 6:** Testar funcionalidades relacionadas à sprint (data e contagem regressiva).  
-- **Missão 7:** Validar modais de confirmação, sucesso e boas-vindas.  
-- **Missão 8:** Avaliar responsividade e acessibilidade da plataforma.  
+
+- **Missão 1:** Validar criação, movimentação, edição e exclusão de tarefas no Kanban. *(REQ-002, REQ-003, REQ-012)*
+- **Missão 2:** Explorar detalhamento da tarefa, comentários e anexos. *(REQ-004, REQ-016)*
+- **Missão 3:** Explorar documentação de casos de teste (criação, edição, exclusão). *(REQ-005, REQ-014)*
+- **Missão 4:** Explorar fluxo de bugs, incluindo evidências (imagens/vídeos). *(REQ-001, REQ-006, REQ-011, REQ-015)*
+- **Missão 5:** Explorar consistência das métricas do dashboard. *(REQ-007)*
+- **Missão 6:** Testar funcionalidades relacionadas à sprint (data e contagem regressiva). *(REQ-008)*
+- **Missão 7:** Validar modais de confirmação, sucesso e boas-vindas. *(REQ-009, REQ-012, REQ-013)*
+- **Missão 8:** Avaliar responsividade, IDs e atalhos da plataforma. *(REQ-010, REQ-017, REQ-018)*
 
 ---
 
 ## 5. Testes Não-Funcionais
 
-| Tipo             | Teste                                                                   | Resultado Esperado                                                                 |
-|------------------|-------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
-| Performance      | Arrastar 100+ tarefas no Kanban                                         | Sistema responde sem travamentos perceptíveis                                     |
-| Performance      | Abertura do dashboard com 200+ tarefas registradas                      | Dashboard carrega métricas em < 3 segundos                                        |
-| Usabilidade      | Criação de tarefa por usuário iniciante                                 | Usuário entende processo sem necessidade de manual                                |
-| Compatibilidade  | Acessar sistema em navegadores (Chrome, Firefox, Edge, Safari)          | Mesma funcionalidade e layout preservado                                          |
-| Responsividade   | Testar aplicação em desktop, tablet e mobile                            | Layout adaptado sem perda de funcionalidade                                       |
-| Segurança        | Upload de arquivo executável como anexo                                 | Sistema bloqueia anexos perigosos, permitindo apenas imagens/vídeos               |
-| Segurança        | Acesso simultâneo de múltiplos usuários                                 | Dados isolados e consistentes                                                     |
-| Extensibilidade  | Adicionar nova coluna no Kanban via configuração                        | Sistema mantém integridade sem impacto nas funcionalidades existentes             |
+| Tipo             | Teste                                                                   | Requisito Relacionado | Resultado Esperado                                                                 |
+|------------------|-------------------------------------------------------------------------|-----------------------|-----------------------------------------------------------------------------------|
+| Performance      | Arrastar 100+ tarefas no Kanban                                         | REQ-002               | Sistema responde sem travamentos perceptíveis                                     |
+| Performance      | Abertura do dashboard com 200+ tarefas registradas                      | REQ-007               | Dashboard carrega métricas em < 3 segundos                                        |
+| Usabilidade      | Criação de tarefa por usuário iniciante                                 | REQ-002, RU-001       | Usuário entende processo sem necessidade de manual                                |
+| Compatibilidade  | Acessar sistema em navegadores (Chrome, Firefox, Edge, Safari)          | REQ-018               | Mesma funcionalidade e layout preservado                                          |
+| Responsividade   | Testar aplicação em desktop, tablet e mobile                            | REQ-018               | Layout adaptado sem perda de funcionalidade                                       |
+| Segurança        | Upload de arquivo executável como anexo                                 | RS-002                | Sistema bloqueia anexos perigosos, permitindo apenas imagens/vídeos               |
+| Segurança        | Acesso simultâneo de múltiplos usuários                                 | RS-001                | Dados isolados e consistentes                                                     |
+| Extensibilidade  | Adicionar nova coluna no Kanban via configuração                        | RNF-005               | Sistema mantém integridade sem impacto nas funcionalidades existentes             |
 
 ---
 
 ## 6. Automação de Testes (Cypress)
 
-| ID   | Condição                                                       | Resultado Esperado                                                             | Camada             |
-|------|-----------------------------------------------------------------|--------------------------------------------------------------------------------|--------------------|
-| AT01 | Criar tarefa preenchendo título e descrição                     | Nova tarefa aparece no *Backlog*                                               | Frontend           |
-| AT02 | Mover tarefa para coluna *Em Desenvolvimento*                   | Tarefa exibida na coluna correta                                               | Frontend           |
-| AT03 | Editar título de uma tarefa                                     | Alteração refletida no cartão                                                  | Frontend           |
-| AT04 | Excluir tarefa                                                  | Modal de confirmação exibido e tarefa removida                                 | Frontend           |
-| AT05 | Adicionar comentário a uma tarefa                               | Comentário listado imediatamente                                               | Frontend           |
-| AT06 | Criar caso de teste em uma tarefa                               | Caso listado na aba correspondente                                             | Backend + Frontend |
-| AT07 | Criar bug e anexar evidência                                    | Bug listado com evidência visível                                              | Backend + Frontend |
-| AT08 | Visualizar dashboard após execução de tarefas e bugs            | Dashboard exibe métricas corretas                                              | Frontend           |
-| AT09 | Definir data de sprint                                          | Data exibida corretamente no header                                            | Backend + Frontend |
-| AT10 | Acessar aplicação em viewport mobile                           | Layout responsivo exibido corretamente                                         | Frontend           |
+| ID   | Condição                                                       | Requisito Relacionado | Resultado Esperado                                                             | Camada             |
+|------|----------------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------|--------------------|
+| AT01 | Criar tarefa preenchendo título e descrição                    | REQ-002               | Nova tarefa aparece no *Backlog*                                               | Frontend           |
+| AT02 | Mover tarefa para coluna *Em Desenvolvimento*                  | REQ-002               | Tarefa exibida na coluna correta                                               | Frontend           |
+| AT03 | Editar título de uma tarefa                                    | REQ-003               | Alteração refletida no cartão                                                  | Frontend           |
+| AT04 | Excluir tarefa                                                 | REQ-012               | Modal de confirmação exibido e tarefa removida                                 | Frontend           |
+| AT05 | Adicionar comentário a uma tarefa                              | REQ-004               | Comentário listado imediatamente                                               | Frontend           |
+| AT06 | Criar caso de teste em uma tarefa                              | REQ-005               | Caso listado na aba correspondente                                             | Frontend           |
+| AT07 | Criar bug e anexar evidência                                   | REQ-001, REQ-006      | Bug listado com evidência visível                                              | Frontend           |
+| AT08 | Visualizar dashboard após execução de tarefas e bugs           | REQ-007               | Dashboard exibe métricas corretas                                              | Frontend           |
+| AT09 | Definir data de sprint                                         | REQ-008               | Data exibida corretamente no header                                            | Frontend           |
+| AT10 | Acessar aplicação em viewport mobile                           | REQ-018               | Layout responsivo exibido corretamente                                         | Frontend           |
 
 ---
 
@@ -143,8 +149,9 @@ O **épico** deste ciclo é validar as principais funcionalidades do sistema **J
 ---
 
 ## 8. Defeitos Conhecidos
+
 *(Nenhum defeito conhecido até o momento)*
 
 ---
 
-📌 **Fonte:** Material adaptado a partir do curso *Liderança em Testes de Software* com Júlio de Lima – [juliodelima.com.br](https://juliodelima.com.br)  
+📌 **Todos os artefatos de teste estão rastreados com os requisitos do backlog (REQ-001, REQ-002, etc.) para garantir rastreabilidade total entre requisitos, testes e documentação.**

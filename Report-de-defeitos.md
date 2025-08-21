@@ -1,47 +1,18 @@
-# Registro de Defeitos – Projeto Jiraiya
+# Defeito
 
-Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.  
+Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 
----
-
-## Defeito
-
-### ID
-Identificador único desse defeito  
-
-### Título
-Descrição breve do defeito encontrado no software  
-
-### Testador
-Nome de quem encontrou o defeito  
-
-### Data e Hora
-Data e hora de quando esse defeito foi encontrado  
-
-### Resultado Esperado
-Como o software deveria estar se comportando  
-
-### Resultado Atual
-Qual problema está acontecendo atualmente  
-
-### Evidências
-Arquivos, prints de tela ou qualquer outra mídia que ajude a reproduzir o defeito  
-
-### Prioridade
-Qual seria a ordem de correção desse defeito perante os demais  
-
-### Severidade
-O quanto esse defeito está impactando o usuário ou negócio  
-
-### Informações sobre o Software
-Versão, ambiente e qualquer outro dado relevante  
-
-### Rastreabilidade
-Casos de Teste que estavam sendo executados quando esse defeito foi encontrado  
-
-### Status
-Estado atual desse defeito no fluxo de gestão de defeitos  
-
----
-
-📌 **Fonte:** Material adaptado a partir do curso *Modelagem, Documentação e Execução de Testes* com Júlio de Lima – [juliodelima.com.br](https://juliodelima.com.br)  
+| Campo                | Descrição                                                                                      |
+|----------------------|-----------------------------------------------------------------------------------------------|
+| **ID**               | DEF-001                                                                                       |
+| **Título**           | Menu lateral não fecha ao clicar fora do botão menu-trigger                                    |
+| **Testador**         | Fulano de Tal                                                                                  |
+| **Data e Hora**      | 21/08/2025 10:32                                                                              |
+| **Resultado Esperado** | Ao clicar fora do menu aberto pelo botão `.menu-trigger`, o menu deveria ser fechado automaticamente. |
+| **Resultado Atual**  | O menu permanece aberto mesmo após clicar fora do botão, obrigando o usuário a clicar novamente no botão para fechar. |
+| **Evidências**       | ![print_menu_bug.png](anexos/print_menu_bug.png)                                              |
+| **Prioridade**       | Média                                                                                         |
+| **Severidade**       | Baixa                                                                                         |
+| **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome 124, Windows 11                                 |
+| **Rastreabilidade**  | CT04 – Mover Tarefa entre Colunas<br>REQ-002 – Kanban com Drag & Drop e WIP                   |
+| **Status**           | Aberto                                                                                        |

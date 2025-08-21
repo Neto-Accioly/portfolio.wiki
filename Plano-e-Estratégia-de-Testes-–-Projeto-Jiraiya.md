@@ -86,16 +86,19 @@ O **épico** deste ciclo é validar as principais funcionalidades do sistema **J
 
 ---
 
-## 4. Missões de Teste Exploratório
+# 4. Charters de Teste Exploratório
 
-- **Missão 1:** Validar criação, movimentação, edição e exclusão de tarefas no Kanban. *(REQ-002, REQ-003, REQ-012)*
-- **Missão 2:** Explorar detalhamento da tarefa, comentários e anexos. *(REQ-004, REQ-016)*
-- **Missão 3:** Explorar documentação de casos de teste (criação, edição, exclusão). *(REQ-005, REQ-014)*
-- **Missão 4:** Explorar fluxo de bugs, incluindo evidências (imagens/vídeos). *(REQ-001, REQ-006, REQ-011, REQ-015)*
-- **Missão 5:** Explorar consistência das métricas do dashboard. *(REQ-007)*
-- **Missão 6:** Testar funcionalidades relacionadas à sprint (data e contagem regressiva). *(REQ-008)*
-- **Missão 7:** Validar modais de confirmação, sucesso e boas-vindas. *(REQ-009, REQ-012, REQ-013)*
-- **Missão 8:** Avaliar responsividade, IDs e atalhos da plataforma. *(REQ-010, REQ-017, REQ-018)*
+| Explore                                                                 | Com                                                      | Para                                                                 |
+|-------------------------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------------------|
+| Criação, movimentação, edição e exclusão de tarefas no Kanban           | Diferentes combinações de status e interações no quadro  | Validar que o fluxo de gerenciamento de tarefas atende aos requisitos (REQ-002, REQ-003, REQ-012) |
+| Detalhamento da tarefa, comentários e anexos                            | Diferentes tipos de arquivos, tamanhos e formatos de texto | Verificar usabilidade, consistência e integridade das informações (REQ-004, REQ-016) |
+| Criação, edição e exclusão de casos de teste na documentação            | Diferentes níveis de detalhamento e versões dos testes   | Avaliar rastreabilidade e manutenção das evidências de QA (REQ-005, REQ-014) |
+| Fluxo de bugs, incluindo anexos de imagens e vídeos                     | Diferentes navegadores e dispositivos                    | Validar clareza do ciclo de vida do bug e robustez do processo de registro (REQ-001, REQ-006, REQ-011, REQ-015) |
+| Métricas apresentadas no dashboard                                      | Diferentes cenários de tarefas concluídas, pendentes e em andamento | Verificar consistência e confiabilidade dos dados exibidos (REQ-007) |
+| Funcionalidades relacionadas à sprint (data e contagem regressiva)      | Diferentes durações de sprint e ajustes de calendário    | Garantir previsibilidade e alinhamento com o time de desenvolvimento (REQ-008) |
+| Modais de confirmação, sucesso e boas-vindas                            | Diferentes sequências de ações do usuário                | Verificar clareza, timing e impacto na experiência do usuário (REQ-009, REQ-012, REQ-013) |
+| Responsividade, identificação de elementos (IDs) e atalhos da plataforma| Diferentes resoluções, navegadores e dispositivos        | Avaliar acessibilidade, consistência de navegação e conformidade técnica (REQ-010, REQ-017, REQ-018) |
+
 
 ---
 

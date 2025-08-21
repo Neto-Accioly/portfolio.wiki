@@ -22,10 +22,9 @@
 
 > (*) Podem ser **(I)**nformações ou **(R)**iscos.  
 
-## Defeitos Evidencia: [(Vídeo)](https://jam.dev/c/636830be-fcd3-4511-b34f-b2fc73545707)
-- O `button.menu-trigger` (3 pontinhos) não está apresentando o comportamento esperado em sistemas modernos, que consiste em fechar automaticamente ao clicar fora.
-
-Evidencia: [(Vídeo)](https://jam.dev/c/636830be-fcd3-4511-b34f-b2fc73545707)  
+## Defeitos
+Evidencia: [(Vídeo)](https://jam.dev/c/636830be-fcd3-4511-b34f-b2fc73545707)
+- O `button.menu-trigger` (3 pontinhos) não está apresentando o comportamento esperado em sistemas modernos, que consiste em fechar automaticamente ao clicar fora.  
 
 ## Perguntas
 - É esperado que o menu rápido continue aberto mesmo quando clico fora dele?  

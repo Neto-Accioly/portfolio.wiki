@@ -136,18 +136,20 @@ O **épico** deste ciclo é validar as principais funcionalidades do sistema **J
 
 ## 7. Mapeamento dos Dados de Teste
 
-| Dado                 | Tipo                       | Responsável | Status     |
-|----------------------|----------------------------|-------------|------------|
-| Título da Tarefa     | String (até 100)           | QA          | Disponível |
-| Descrição da Tarefa  | Texto livre                | QA          | Disponível |
-| Prioridade da Tarefa | Enum (Baixa, Média, Alta)  | QA          | Disponível |
-| Tipo da Tarefa       | Enum (Feature, Bug, Teste) | QA          | Disponível |
-| Status da Tarefa     | Enum (Backlog, Em Dev...)  | QA          | Disponível |
-| Comentário           | Texto + Anexo opcional     | QA          | Disponível |
-| Caso de Teste        | Texto livre                | QA          | Disponível |
-| Bug (Título/Descrição)| String/Texto livre        | QA          | Disponível |
-| Evidência            | Arquivo (imagem/vídeo)     | QA          | Disponível |
-| Data Fim da Sprint   | Data (dd/mm/yyyy)          | QA          | Disponível |
+| Dado                 | Tipo                       | Exemplos de Valores                                     | Responsável | Status     |
+|----------------------|----------------------------|--------------------------------------------------------|-------------|------------|
+| Título da Tarefa     | String (até 100)           | "Implementar login", "Corrigir bug do Kanban"          | QA          | Disponível |
+| Descrição da Tarefa  | Texto livre                | "Usuário deve conseguir logar com e-mail/senha válidos"| QA          | Disponível |
+| Prioridade da Tarefa | Enum (Baixa, Média, Alta)  | Baixa, Média, Alta                                     | QA          | Disponível |
+| Tipo da Tarefa       | Enum (Feature, Bug, Teste) | Feature, Bug, Teste                                    | QA          | Disponível |
+| Status da Tarefa     | Enum                       | Backlog, Em Desenvolvimento, Em Teste, Concluída       | QA          | Disponível |
+| Comentário           | Texto + Anexo opcional     | "Esse bug ocorre apenas no Firefox" + screenshot.png   | QA          | Disponível |
+| Caso de Teste        | Texto livre                | "CT01 – Validar login com credenciais válidas"         | QA          | Disponível |
+| Bug (Título/Descrição)| String/Texto livre        | Título: "Erro ao mover tarefa"; Descrição: "Tarefa não atualiza de coluna" | QA | Disponível |
+| Evidência            | Arquivo (imagem/vídeo)     | evid_bug01.png, video_bug02.mp4                        | QA          | Disponível |
+| Data Fim da Sprint   | Data (dd/mm/yyyy)          | 25/08/2025, 30/09/2025                                 | QA          | Disponível |
+| Usuários de Teste    | Login/senha fictícios      | user1@test.com / 123456; admin@test.com / admin@123    | QA          | Disponível |
+| Arquivos para Upload | Imagens, vídeos, PDF       | teste.png, documento.pdf, evid.mp4                     | QA          | Disponível |
 
 ---
 

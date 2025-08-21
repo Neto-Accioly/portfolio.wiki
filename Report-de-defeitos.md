@@ -10,11 +10,9 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 | **Data e Hora**      | 21/08/2025 21:32                                                                              |
 | **Resultado Esperado** | Ao clicar fora do menu aberto pelo botão `.menu-trigger`, o menu deveria ser fechado automaticamente. |
 | **Resultado Atual**  | O menu permanece aberto mesmo após clicar fora do botão, obrigando o usuário a clicar novamente no botão para fechar. |
-| **Evidências**       | (anexos/print_menu_bug.png)                                              |
+| **Evidências**       | [(anexos/print_menu_bug.png)](https://www.notion.so/DEF-001-256ec270496d805b9bd1dccdeec4c775?source=copy_link)                                              |
 | **Prioridade**       | Média                                                                                         |
 | **Severidade**       | Baixa                                                                                         |
 | **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome 124, Windows 11                                 |
 | **Rastreabilidade**  | CT04 – Mover Tarefa entre Colunas<br>REQ-002 – Kanban com Drag & Drop e WIP                   |
 | **Status**           | Aberto                                                                                        |
-
-<img width="1916" height="921" alt="image" src="https://github.com/user-attachments/assets/65463b4d-2d75-4039-9aea-410429e75012" />

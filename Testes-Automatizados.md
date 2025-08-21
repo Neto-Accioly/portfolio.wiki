@@ -11,7 +11,7 @@ Dado que o usuário acessa o sistema Jiraiya pela primeira vez
 E o modal de boas-vindas é exibido
 Quando o usuário clica em "Começar a usar o Jiraiya"
 Então o modal de boas-vindas deve ser fechado
-
+```
 ## Cenário: CT01 - Criar nova tarefa no Kanban
 
 Dado que o formulário "Nova Tarefa" está visível

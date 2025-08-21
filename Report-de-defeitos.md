@@ -6,8 +6,8 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 |----------------------|-----------------------------------------------------------------------------------------------|
 | **ID**               | DEF-001                                                                                       |
 | **Título**           | Menu lateral não fecha ao clicar fora do botão menu-trigger                                    |
-| **Testador**         | Fulano de Tal                                                                                  |
-| **Data e Hora**      | 21/08/2025 10:32                                                                              |
+| **Testador**         | Neto Accioly                                                                                  |
+| **Data e Hora**      | 21/08/2025 21:32                                                                              |
 | **Resultado Esperado** | Ao clicar fora do menu aberto pelo botão `.menu-trigger`, o menu deveria ser fechado automaticamente. |
 | **Resultado Atual**  | O menu permanece aberto mesmo após clicar fora do botão, obrigando o usuário a clicar novamente no botão para fechar. |
 | **Evidências**       | ![print_menu_bug.png](anexos/print_menu_bug.png)                                              |

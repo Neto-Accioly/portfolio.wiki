@@ -2,7 +2,7 @@
 [Session-Based Test Management - John Bach (2001)](https://www.satisfice.com/download/session-based-test-management)  
 
 ## Informações da Sessão
-|ID---| Data e Hora do Início | Nome do Testador | Módulo                  |
+|ID| Data e Hora do Início | Nome do Testador | Módulo                  |
 |-----|-----------------------|------------------|-------------------------|
 |TE01| 21 de Agosto de 2025  | Neto Accioly     | Menu rápido da Tarefa   |
 

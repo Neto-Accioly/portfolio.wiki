@@ -6,69 +6,69 @@
 
 ## Requisitos
 
-| Código    | Funcionalidade                                         | Descrição                                                                                   | Critérios de Aceite                                                                                                    |
-|-----------|--------------------------------------------------------|---------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
-| REQ-001   | Report de Bugs                                         | Permitir o registro, edição, exclusão e visualização de bugs associados a tarefas, incluindo anexos de evidências. | - É possível criar, editar e excluir bugs em tarefas.<br>- Bugs exibem título, descrição, prioridade e status.<br>- É possível anexar imagens/vídeos a bugs.<br>- Evidências ficam visíveis no modal do bug. |
-| REQ-002   | Kanban com Drag & Drop e WIP                           | Permitir criar, editar, excluir e mover tarefas entre colunas do Kanban via drag & drop, com limite WIP. | - Tarefas podem ser criadas, editadas e excluídas.<br>- Tarefas podem ser movidas entre colunas por drag & drop.<br>- A coluna "Em Desenvolvimento" limita a 3 tarefas.<br>- Cada tarefa recebe um ID único. |
-| REQ-003   | Edição de Tarefas                                      | Permitir editar todos os campos de uma tarefa já criada.                                    | - Todos os campos de uma tarefa podem ser editados.<br>- Alterações são refletidas imediatamente no Kanban.            |
-| REQ-004   | Comentários com Anexos                                 | Permitir adicionar, editar, excluir e anexar arquivos em comentários de tarefas.            | - É possível adicionar, editar e excluir comentários.<br>- Comentários aceitam anexos de imagem/vídeo.<br>- Anexos ficam disponíveis para visualização local. |
-| REQ-005   | Casos de Teste                                         | Permitir documentar, editar e excluir casos de teste vinculados a tarefas.                  | - É possível adicionar, editar e excluir casos de teste em cada tarefa.<br>- Casos de teste são listados na aba "Documentação". |
-| REQ-006   | Evidências                                             | Permitir anexar imagens/vídeos como evidências a bugs, exibindo-as no modal do bug.         | - Apenas imagens e vídeos podem ser anexados.<br>- Evidências ficam visíveis no modal do bug.<br>- Modal de sucesso exibido ao salvar evidências. |
-| REQ-007   | Dashboard                                              | Exibir métricas de progresso, bugs, tarefas e burndown em um dashboard visual.              | - Dashboard exibe métricas de tarefas concluídas, bugs abertos/fechados e casos de teste executados.<br>- Gráfico burndown é exibido corretamente. |
-| REQ-008   | Sprint e Countdown                                     | Permitir definir a data de fim da sprint e exibir a contagem regressiva de dias.            | - Usuário pode definir a data de fim da sprint.<br>- Contagem regressiva de dias é exibida no header.                   |
-| REQ-009   | Boas‑vindas                                            | Exibir modal de boas-vindas na primeira visita do usuário.                                  | - Modal de boas-vindas é exibido apenas na primeira visita.<br>- Usuário pode fechar o modal e iniciar o uso normalmente. |
-| REQ-010   | IDs de Tarefas                                         | Exibir IDs únicos e sequenciais em cada tarefa.                                             | - Cada tarefa recebe um ID único e sequencial.<br>- ID é exibido no card da tarefa.                                     |
-| REQ-011   | Seleção de Bug para Evidências                         | Permitir selecionar o bug ao qual as evidências serão anexadas.                             | - Usuário pode escolher o bug antes de anexar evidências.<br>- Evidências são vinculadas ao bug selecionado.            |
-| REQ-012   | Confirmação de Exclusão                                | Exibir modal de confirmação ao excluir tarefas.                                             | - Modal de confirmação é exibido ao tentar excluir uma tarefa.<br>- Exclusão só ocorre após confirmação do usuário.      |
-| REQ-013   | Sucesso ao Salvar Evidências                           | Exibir modal de sucesso ao salvar evidências em um bug.                                     | - Modal de sucesso é exibido após salvar evidências.<br>- Informações do bug e evidências são apresentadas no modal.    |
-| REQ-014   | Edição de Caso de Teste                                | Permitir editar casos de teste já cadastrados.                                              | - Casos de teste podem ser editados.<br>- Alterações são refletidas imediatamente na lista de casos de teste.           |
-| REQ-015   | Edição de Bug                                          | Permitir editar bugs já cadastrados.                                                        | - Bugs podem ser editados.<br>- Alterações são refletidas imediatamente na lista de bugs.                               |
-| REQ-016   | Edição de Comentário                                   | Permitir editar comentários já cadastrados.                                                 | - Comentários podem ser editados.<br>- Alterações são refletidas imediatamente na lista de comentários.                 |
-| REQ-017   | Atalhos e Interações                                   | Oferecer atalhos e dicas rápidas para navegação e ações.                                    | - Atalhos e dicas rápidas são exibidos na interface.<br>- Usuário pode navegar e executar ações rapidamente.            |
-| REQ-018   | Responsividade e Acessibilidade                        | Garantir uso em desktop/mobile e acessibilidade por teclado/leitores de tela.               | - Sistema funciona corretamente em diferentes dispositivos.<br>- Todos os elementos são acessíveis por teclado e leitores de tela. |
+| Código   | Funcionalidade                   | Descrição                                                                 | Critérios de Aceite                                                                                   |
+|----------|----------------------------------|---------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| REQ-001  | Report de Bugs                   | Permitir o registro, edição, exclusão e visualização de bugs associados a tarefas, incluindo anexos de evidências. | - É possível criar, editar e excluir bugs em tarefas.<br>- Bugs exibem título, descrição, prioridade e status.<br>- É possível anexar imagens/vídeos a bugs.<br>- Evidências ficam visíveis no modal do bug. |
+| REQ-002  | Kanban com Drag & Drop e WIP     | Permitir criar, editar, excluir e mover tarefas entre colunas do Kanban via drag & drop, com limite WIP. | - Tarefas podem ser criadas, editadas e excluídas.<br>- Tarefas podem ser movidas entre colunas por drag & drop.<br>- A coluna "Em Desenvolvimento" limita a 3 tarefas.<br>- Cada tarefa recebe um ID único. |
+| REQ-003  | Edição de Tarefas                | Permitir editar todos os campos de uma tarefa já criada.                  | - Todos os campos de uma tarefa podem ser editados.<br>- Alterações são refletidas imediatamente no Kanban. |
+| REQ-004  | Comentários com Anexos           | Permitir adicionar, editar, excluir e anexar arquivos em comentários de tarefas. | - É possível adicionar, editar e excluir comentários.<br>- Comentários aceitam anexos de imagem/vídeo.<br>- Anexos ficam disponíveis para visualização local. |
+| REQ-005  | Casos de Teste                   | Permitir documentar, editar e excluir casos de teste vinculados a tarefas. | - É possível adicionar, editar e excluir casos de teste em cada tarefa.<br>- Casos de teste são listados na aba "Documentação". |
+| REQ-006  | Evidências                       | Permitir anexar imagens/vídeos como evidências a bugs, exibindo-as no modal do bug. | - Apenas imagens e vídeos podem ser anexados.<br>- Evidências ficam visíveis no modal do bug.<br>- Modal de sucesso exibido ao salvar evidências. |
+| REQ-007  | Dashboard                        | Exibir métricas de progresso, bugs, tarefas e burndown em um dashboard visual. | - Dashboard exibe métricas de tarefas concluídas, bugs abertos/fechados e casos de teste executados.<br>- Gráfico burndown é exibido corretamente. |
+| REQ-008  | Sprint e Countdown               | Permitir definir a data de fim da sprint e exibir a contagem regressiva de dias. | - Usuário pode definir a data de fim da sprint.<br>- Contagem regressiva de dias é exibida no header. |
+| REQ-009  | Boas‑vindas                      | Exibir modal de boas-vindas na primeira visita do usuário.                | - Modal de boas-vindas é exibido apenas na primeira visita.<br>- Usuário pode fechar o modal e iniciar o uso normalmente. |
+| REQ-010  | IDs de Tarefas                   | Exibir IDs únicos e sequenciais em cada tarefa.                           | - Cada tarefa recebe um ID único e sequencial.<br>- ID é exibido no card da tarefa. |
+| REQ-011  | Seleção de Bug para Evidências   | Permitir selecionar o bug ao qual as evidências serão anexadas.           | - Usuário pode escolher o bug antes de anexar evidências.<br>- Evidências são vinculadas ao bug selecionado. |
+| REQ-012  | Confirmação de Exclusão          | Exibir modal de confirmação ao excluir tarefas.                           | - Modal de confirmação é exibido ao tentar excluir uma tarefa.<br>- Exclusão só ocorre após confirmação do usuário. |
+| REQ-013  | Sucesso ao Salvar Evidências     | Exibir modal de sucesso ao salvar evidências em um bug.                   | - Modal de sucesso é exibido após salvar evidências.<br>- Informações do bug e evidências são apresentadas no modal. |
+| REQ-014  | Edição de Caso de Teste          | Permitir editar casos de teste já cadastrados.                            | - Casos de teste podem ser editados.<br>- Alterações são refletidas imediatamente na lista de casos de teste. |
+| REQ-015  | Edição de Bug                    | Permitir editar bugs já cadastrados.                                      | - Bugs podem ser editados.<br>- Alterações são refletidas imediatamente na lista de bugs. |
+| REQ-016  | Edição de Comentário             | Permitir editar comentários já cadastrados.                               | - Comentários podem ser editados.<br>- Alterações são refletidas imediatamente na lista de comentários. |
+| REQ-017  | Atalhos e Interações             | Oferecer atalhos e dicas rápidas para navegação e ações.                  | - Atalhos e dicas rápidas são exibidos na interface.<br>- Usuário pode navegar e executar ações rapidamente. |
+| REQ-018  | Responsividade e Acessibilidade  | Garantir uso em desktop/mobile e acessibilidade por teclado/leitores de tela. | - Sistema funciona corretamente em diferentes dispositivos.<br>- Todos os elementos são acessíveis por teclado e leitores de tela. |
 
 ---
 
 ## 2. Requisitos Não Funcionais
 
-| Código    | Descrição                                                                                   | Critérios de Aceite                                                                                   |
-|-----------|---------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| RNF-001   | O sistema deve ser desenvolvido em HTML, CSS e JavaScript puro.                             | - Não utiliza frameworks ou bibliotecas externas.<br>- Todo o código-fonte é entregue em arquivos HTML, CSS e JS puros. |
-| RNF-002   | O layout deve ser moderno, limpo e agradável.                                               | - Interface visualmente organizada, com cores e espaçamentos agradáveis.<br>- Elementos alinhados e legíveis em todas as telas. |
-| RNF-003   | O código deve ser organizado, com separação clara entre estrutura, estilo e lógica.         | - HTML, CSS e JS estão separados em arquivos distintos.<br>- Não há código misturado entre camadas.   |
-| RNF-004   | O sistema deve ser fácil de usar, com feedback visual para ações do usuário.                | - Todas as ações (criar, editar, excluir, mover) exibem feedback visual imediato.<br>- Modais, tooltips e mensagens de confirmação são utilizados. |
-| RNF-005   | O sistema deve ser facilmente extensível para novas funcionalidades.                        | - Novas colunas, campos ou fluxos podem ser adicionados sem reescrever o sistema.<br>- Estrutura modular e comentada. |
+| Código   | Descrição                                                                 | Critérios de Aceite                                                                                   |
+|----------|---------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| RNF-001  | O sistema deve ser desenvolvido em HTML, CSS e JavaScript puro.           | - Não utiliza frameworks ou bibliotecas externas.<br>- Todo o código-fonte é entregue em arquivos HTML, CSS e JS puros. |
+| RNF-002  | O layout deve ser moderno, limpo e agradável.                             | - Interface visualmente organizada, com cores e espaçamentos agradáveis.<br>- Elementos alinhados e legíveis em todas as telas. |
+| RNF-003  | O código deve ser organizado, com separação clara entre estrutura, estilo e lógica. | - HTML, CSS e JS estão separados em arquivos distintos.<br>- Não há código misturado entre camadas.   |
+| RNF-004  | O sistema deve ser fácil de usar, com feedback visual para ações do usuário. | - Todas as ações (criar, editar, excluir, mover) exibem feedback visual imediato.<br>- Modais, tooltips e mensagens de confirmação são utilizados. |
+| RNF-005  | O sistema deve ser facilmente extensível para novas funcionalidades.       | - Novas colunas, campos ou fluxos podem ser adicionados sem reescrever o sistema.<br>- Estrutura modular e comentada. |
 
 ---
 
 ## 3. Requisitos de Interface
 
-| Código    | Descrição                                                                                   | Critérios de Aceite                                                                                   |
-|-----------|---------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| RI-001    | Header: Exibe logo, nome do sistema, controles de sprint e botão para dashboard.            | - Header sempre visível no topo.<br>- Logo, nome, campo de data da sprint, botão "Definir" e botão "Dashboard" presentes e funcionais. |
-| RI-002    | Toolbar: Formulário para adicionar nova tarefa.                                             | - Formulário com campos obrigatórios (título, prioridade, tipo) e opcionais (descrição).<br>- Botão "Adicionar ao Backlog" disponível. |
-| RI-003    | Kanban: Quadro com colunas e cartões de tarefa.                                             | - Todas as colunas do fluxo exibidas.<br>- Cartões de tarefa mostram título, ID, prioridade, tipo e status.<br>- Drag & drop funcional. |
-| RI-004    | Modais: Para detalhes de tarefa, dashboard, edição de bugs, comentários, evidências, confirmação e boas-vindas. | - Todos os modais são acessíveis por teclado e mouse.<br>- Modais exibem informações e ações corretas.<br>- Fechamento por botão ou tecla ESC. |
-| RI-005    | Footer: Informações sobre o sistema e atalhos.                                              | - Footer sempre visível.<br>- Exibe nome do sistema, funcionalidades e atalhos principais.            |
+| Código   | Descrição                                                                 | Critérios de Aceite                                                                                   |
+|----------|---------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| RI-001   | Header: Exibe logo, nome do sistema, controles de sprint e botão para dashboard. | - Header sempre visível no topo.<br>- Logo, nome, campo de data da sprint, botão "Definir" e botão "Dashboard" presentes e funcionais. |
+| RI-002   | Toolbar: Formulário para adicionar nova tarefa.                           | - Formulário com campos obrigatórios (título, prioridade, tipo) e opcionais (descrição).<br>- Botão "Adicionar ao Backlog" disponível. |
+| RI-003   | Kanban: Quadro com colunas e cartões de tarefa.                           | - Todas as colunas do fluxo exibidas.<br>- Cartões de tarefa mostram título, ID, prioridade, tipo e status.<br>- Drag & drop funcional. |
+| RI-004   | Modais: Para detalhes de tarefa, dashboard, edição de bugs, comentários, evidências, confirmação e boas-vindas. | - Todos os modais são acessíveis por teclado e mouse.<br>- Modais exibem informações e ações corretas.<br>- Fechamento por botão ou tecla ESC. |
+| RI-005   | Footer: Informações sobre o sistema e atalhos.                            | - Footer sempre visível.<br>- Exibe nome do sistema, funcionalidades e atalhos principais.            |
 
 ---
 
 ## 4. Requisitos de Usabilidade
 
-| Código    | Descrição                                                                                   | Critérios de Aceite                                                                                   |
-|-----------|---------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| RU-001    | Dicas rápidas e atalhos visíveis para o usuário.                                            | - Dicas e atalhos exibidos no modal de boas-vindas, footer e cards de boas-vindas.<br>- Atalhos funcionam conforme descrito. |
-| RU-002    | Feedback visual em todas as ações (adição, edição, exclusão).                               | - Toda ação relevante gera mensagem visual (toast, modal, destaque, etc).                             |
-| RU-003    | Navegação intuitiva entre tarefas, bugs, casos de teste e dashboard.                        | - Usuário consegue acessar qualquer funcionalidade em até 2 cliques.<br>- Fluxos não exigem conhecimento prévio. |
+| Código   | Descrição                                                                 | Critérios de Aceite                                                                                   |
+|----------|---------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| RU-001   | Dicas rápidas e atalhos visíveis para o usuário.                          | - Dicas e atalhos exibidos no modal de boas-vindas, footer e cards de boas-vindas.<br>- Atalhos funcionam conforme descrito. |
+| RU-002   | Feedback visual em todas as ações (adição, edição, exclusão).             | - Toda ação relevante gera mensagem visual (toast, modal, destaque, etc).                             |
+| RU-003   | Navegação intuitiva entre tarefas, bugs, casos de teste e dashboard.      | - Usuário consegue acessar qualquer funcionalidade em até 2 cliques.<br>- Fluxos não exigem conhecimento prévio. |
 
 ---
 
 ## 5. Requisitos de Segurança
 
-| Código    | Descrição                                                                                   | Critérios de Aceite                                                                                   |
-|-----------|---------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| RS-001    | O sistema não armazena dados sensíveis.                                                     | - Nenhum dado pessoal, senha ou informação sensível é solicitado ou salvo.<br>- Dados ficam apenas no navegador do usuário. |
-| RS-002    | Os arquivos anexados são apenas para visualização local (não há upload para servidor).      | - Uploads de arquivos não enviam dados para servidores externos.<br>- Apenas imagens e vídeos são aceitos como anexos. |
+| Código   | Descrição                                                                 | Critérios de Aceite                                                                                   |
+|----------|---------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| RS-001   | O sistema não armazena dados sensíveis.                                   | - Nenhum dado pessoal, senha ou informação sensível é solicitado ou salvo.<br>- Dados ficam apenas no navegador do usuário. |
+| RS-002   | Os arquivos anexados são apenas para visualização local (não há upload para servidor). | - Uploads de arquivos não enviam dados para servidores externos.<br>- Apenas imagens e vídeos são aceitos como anexos. |
 
 ---
 

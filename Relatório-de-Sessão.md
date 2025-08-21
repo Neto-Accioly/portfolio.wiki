@@ -1,6 +1,5 @@
 # Relatório de Sessão  
-*Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)*
-https://www.satisfice.com/download/session-based-test-management  
+[Session-Based Test Management - John Bach (2001)](https://www.satisfice.com/download/session-based-test-management)  
 
 ## Informações da Sessão
 | Data e Hora do Início | Nome do Testador | Módulo                  |

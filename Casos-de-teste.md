@@ -13,7 +13,7 @@ Baseado na ISO-29119-3.
 
 **Pré-Condições:**  
 - Usuário acessa o Jiraiya.
-- O formulário "Nova Tarefa" está visível na parte superior da tela, contendo os campos "Título", "Descrição", "Prioridade" e "Tipo".
+- O formulário "Nova Tarefa" está visível na parte superior da tela, contendo os campos "Título", "Descrição" e "Prioridade".
 
 **Passos:**
 
@@ -22,12 +22,15 @@ Baseado na ISO-29119-3.
 | Passo 1: Preencher o campo "Título" com o nome da tarefa             | O texto digitado aparece no campo                                      |
 | Passo 2: Preencher o campo "Descrição" com detalhes da tarefa        | O texto digitado aparece no campo                                      |
 | Passo 3: Selecionar a "Prioridade" desejada                          | Opções "Alta", "Média" e "Baixa" são exibidas e podem ser escolhidas   |
-| Passo 4: Selecionar o "Tipo" desejado                                | Opções "Feature", "Bug" e "Melhoria" são exibidas e podem ser escolhidas|
-| Passo 5: Clicar em "Adicionar ao Backlog"                            | A tarefa criada aparece na coluna "Backlog" do Kanban                  |
+| Passo 4: Clicar em "Adicionar ao Backlog"                            | A tarefa criada aparece na coluna "Backlog" do Kanban                  |
+| Passo 5: Duplo Clique na tarefa criada                               | Deve abrir a modal com para edição da tarefa                           |                   
+| Passo 6: Selecionar o "Tipo" desejado                                | Opções "Feature", "Bug" e "Melhoria" são exibidas e podem ser escolhidas |
+| Passo 7: Clique no botão salvar                                      | Deve retornar para a tela principal onde a tarefa apresentara o um tag com o "Tipo" selecionado|
 
 **Pós-Condições:**  
-- Tarefa registrada e visível na coluna "Backlog" do Kanban.
+- Tarefa registrada e visível na coluna "Backlog" do Kanban com os campos apresentados corretamente.
 - Status inicial definido como *Backlog*.
+- Tipo selecionado exibido como tag na tarefa.
 
 ---
 

@@ -1,7 +1,7 @@
 # Funcionalidade: Kanban do Jiraiya - Gerenciamento de Tarefas
 
 **Rastreabilidade:** Automação de Testes (Cypress) - [AT01] - [REQ-002]  
-**Evidência:** [Vídeo](https://jam.dev/c/29ab5f22-d5d7-4bd9-8d4d-df01b1733f4b)📩
+**Evidência:** [Vídeo da execução do teste automatizado.](https://jam.dev/c/29ab5f22-d5d7-4bd9-8d4d-df01b1733f4b)📩
 
 ---
 

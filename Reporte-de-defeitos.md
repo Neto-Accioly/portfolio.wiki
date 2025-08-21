@@ -10,7 +10,7 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 | **Data e Hora**      | 21/08/2025 21:32                                                                              |
 | **Resultado Esperado** | Ao clicar fora do menu rápido da tarefa (.menu-trigger), o menu deveria ser fechado automaticamente. |
 | **Resultado Atual**  | O menu rápido da tarefa permanece aberto mesmo após clicar fora do botão, obrigando o usuário a clicar novamente no botão para fechar. |
-| **Evidências**       | [(Vídeo)](https://jam.dev/c/29ab5f22-d5d7-4bd9-8d4d-df01b1733f4b)                                              |
+| **Evidências**       | [(Vídeo)](https://jam.dev/c/636830be-fcd3-4511-b34f-b2fc73545707)                                              |
 | **Prioridade**       | Média                                                                                         |
 | **Severidade**       | Baixa                                                                                         |
 | **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Windows 11                                 |

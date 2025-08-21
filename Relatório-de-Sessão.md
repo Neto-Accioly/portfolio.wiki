@@ -25,7 +25,7 @@
 ## Defeitos
 - O `button.menu-trigger` (3 pontinhos) não está apresentando o comportamento esperado em sistemas modernos, que consiste em fechar automaticamente ao clicar fora.
 
-###Evidencia: [(Vídeo)](https://jam.dev/c/29ab5f22-d5d7-4bd9-8d4d-df01b1733f4b)  
+### Evidencia: [(Vídeo)](https://jam.dev/c/636830be-fcd3-4511-b34f-b2fc73545707)  
 
 ## Perguntas
 - É esperado que o menu rápido continue aberto mesmo quando clico fora dele?  

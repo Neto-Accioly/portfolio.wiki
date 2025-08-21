@@ -2,9 +2,9 @@
 [Session-Based Test Management - John Bach (2001)](https://www.satisfice.com/download/session-based-test-management)  
 
 ## Informações da Sessão
-| Data e Hora do Início | Nome do Testador | Módulo                  |
-|-----------------------|------------------|-------------------------|
-| 21 de Agosto de 2025  | Neto Accioly     | Menu rápido da Tarefa   |
+|ID---| Data e Hora do Início | Nome do Testador | Módulo                  |
+|-----|-----------------------|------------------|-------------------------|
+|TE01| 21 de Agosto de 2025  | Neto Accioly     | Menu rápido da Tarefa   |
 
 ## Test Charter
 - **Explore:** a funcionalidade do menu rápido da tarefa  

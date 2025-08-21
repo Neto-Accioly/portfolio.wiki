@@ -6,14 +6,14 @@
 ---
 
 ## Contexto
+```gherkin
 Dado que o usuário acessa o sistema Jiraiya pela primeira vez
 E o modal de boas-vindas é exibido
 Quando o usuário clica em "Começar a usar o Jiraiya"
 Então o modal de boas-vindas deve ser fechado
 
----
+Cenário: CT01 - Criar nova tarefa no Kanban
 
-## Cenário: CT01 - Criar nova tarefa no Kanban
 Dado que o formulário "Nova Tarefa" está visível
 E os campos "Título", "Descrição" e "Prioridade" estão disponíveis
 Quando o usuário preenche o título com "Tarefa de teste <timestamp>"
@@ -25,9 +25,8 @@ E a tarefa deve ter status "Backlog"
 E a prioridade da tarefa deve ser "Alta"
 E a tarefa deve possuir um identificador único no formato "JRY-0001"
 
----
+Cenário: CT01.1 - Editar tipo da tarefa criada
 
-## Cenário: CT01.1 - Editar tipo da tarefa criada
 Dado que uma tarefa recém-criada está no Backlog
 Quando o usuário abre o modal de edição da tarefa
 Então as opções de tipo devem incluir "🚀 Feature", "🐛 Bug" e "⚡ Melhoria"
@@ -35,4 +34,5 @@ Quando o usuário seleciona o tipo "Melhoria"
 E salva a alteração
 Então o tipo da tarefa deve ser exibido como "Melhoria"
 E o status da tarefa deve permanecer "Backlog"
+
 

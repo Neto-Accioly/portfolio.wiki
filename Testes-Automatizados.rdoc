@@ -1,4 +1,4 @@
-Funcionalidade: Kanban do Jiraiya - Gerenciamento de Tarefas
+  Funcionalidade: Kanban do Jiraiya - Gerenciamento de Tarefas
 
   Rastreabilidade: Automação de Testes (Cypress) - [AT01] - [REQ-002]
 

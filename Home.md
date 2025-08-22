@@ -1,8 +1,8 @@
 # Jiraiya – Análise Geral do Projeto
 
-**Jiraiya** é uma plataforma web para gestão de projetos, focada em Kanban, documentação de casos de teste, controle de bugs, evidências e métricas de acompanhamento. O sistema é moderno, responsivo e pensado para equipes ágeis.
+**Jiraiya** é uma plataforma web para gestão de projetos, com estrutura inspirada no Kanban, documentação de casos de teste, controle de bugs, evidências e métricas de acompanhamento.
 
-O Jiraiya nasceu como parte do meu portfólio de Qualidade de Software (QA), fruto de uma jornada de aprendizado. Mesmo não sendo desenvolvedor, decidi criar do zero uma plataforma de gestão de projetos, Kanban, documentação de testes e controle de bugs, contando com o apoio de inteligência artificial generativa para transformar ideias em código.
+O Jiraiya nasceu como parte do meu portfólio de Qualidade de Software (QA), fruto de uma jornada de aprendizado. Mesmo não sendo desenvolvedor, decidi criar do zero uma plataforma de gestão de projetos, inspirado no Kanban com documentação de testes e controle de bugs, contando com o apoio de inteligência artificial generativa para transformar ideias em código.
 Minha missão com o Jiraiya vai além do desenvolvimento: ele será meu laboratório de testes, documentação e automação, onde vou aplicar na prática tudo que aprendi sobre qualidade de software na Mentoria M2.0 do [Júlio de Lima](https://www.linkedin.com/in/juliodelimas/).
 
 ---
@@ -12,12 +12,12 @@ Minha missão com o Jiraiya vai além do desenvolvimento: ele será meu laborat�
 | Código   | Funcionalidade                   | Descrição                                                                 | Critérios de Aceite                                                                                   |
 |----------|----------------------------------|---------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | REQ-001  | Report de Bugs                   | Permitir o registro, edição, exclusão e visualização de bugs associados a tarefas, incluindo anexos de evidências. | - É possível criar, editar e excluir bugs em tarefas.<br>- Bugs exibem título, descrição, prioridade e status.<br>- É possível anexar imagens/vídeos a bugs.<br>- Evidências ficam visíveis no modal do bug. |
-| REQ-002  | Kanban com Drag & Drop e WIP     | Permitir criar, editar, excluir e mover tarefas entre colunas do Kanban via drag & drop, com limite WIP. | - Tarefas podem ser criadas, editadas e excluídas.<br>- Tarefas podem ser movidas entre colunas por drag & drop.<br>- A coluna "Em Desenvolvimento" limita a 3 tarefas.<br>- Cada tarefa recebe um ID único. |
-| REQ-003  | Edição de Tarefas                | Permitir editar todos os campos de uma tarefa já criada.                  | - Todos os campos de uma tarefa podem ser editados.<br>- Alterações são refletidas imediatamente no Kanban. |
+| REQ-002  | Quadro Kanban com Drag & Drop e WIP     | Permitir criar, editar, excluir e mover tarefas entre colunas do Kanban via drag & drop, com limite WIP. | - Tarefas podem ser criadas, editadas e excluídas.<br>- Tarefas podem ser movidas entre colunas por drag & drop.<br>- A coluna "Em Desenvolvimento" limita a 3 tarefas.<br>- Cada tarefa recebe um ID único. |
+| REQ-003  | Edição de Tarefas                | Permitir editar todos os campos de uma tarefa já criada.                  | - Todos os campos de uma tarefa podem ser editados.<br>- Alterações são refletidas imediatamente no quadro Kanban. |
 | REQ-004  | Comentários com Anexos           | Permitir adicionar, editar, excluir e anexar arquivos em comentários de tarefas. | - É possível adicionar, editar e excluir comentários.<br>- Comentários aceitam anexos de imagem/vídeo.<br>- Anexos ficam disponíveis para visualização local. |
 | REQ-005  | Casos de Teste                   | Permitir documentar, editar e excluir casos de teste vinculados a tarefas. | - É possível adicionar, editar e excluir casos de teste em cada tarefa.<br>- Casos de teste são listados na aba "Documentação". |
 | REQ-006  | Evidências                       | Permitir anexar imagens/vídeos como evidências a bugs, exibindo-as no modal do bug. | - Apenas imagens e vídeos podem ser anexados.<br>- Evidências ficam visíveis no modal do bug.<br>- Modal de sucesso exibido ao salvar evidências. |
-| REQ-007  | Dashboard                        | Exibir métricas de progresso, bugs, tarefas e burndown em um dashboard visual. | - Dashboard exibe métricas de tarefas concluídas, bugs abertos/fechados e casos de teste executados.<br>- Gráfico burndown é exibido corretamente. |
+| REQ-007  | Dashboard                        | Exibir métricas de progresso, bugs, tarefas e burndown em um dashboard visual. | - Dashboard exibe métricas de tarefas concluídas, bugs abertos/fechados e casos de teste executados.<br> |
 | REQ-008  | Sprint e Countdown               | Permitir definir a data de fim da sprint e exibir a contagem regressiva de dias. | - Usuário pode definir a data de fim da sprint.<br>- Contagem regressiva de dias é exibida no header. |
 | REQ-009  | Boas‑vindas                      | Exibir modal de boas-vindas na primeira visita do usuário.                | - Modal de boas-vindas é exibido apenas na primeira visita.<br>- Usuário pode fechar o modal e iniciar o uso normalmente. |
 | REQ-010  | IDs de Tarefas                   | Exibir IDs únicos e sequenciais em cada tarefa.                           | - Cada tarefa recebe um ID único e sequencial.<br>- ID é exibido no card da tarefa. |
@@ -70,8 +70,7 @@ Minha missão com o Jiraiya vai além do desenvolvimento: ele será meu laborat�
 
 | Código   | Descrição                                                                 | Critérios de Aceite                                                                                   |
 |----------|---------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| RS-001   | O sistema não armazena dados sensíveis.                                   | - Nenhum dado pessoal, senha ou informação sensível é solicitado ou salvo.<br>- Dados ficam apenas no navegador do usuário. |
-| RS-002   | Os arquivos anexados são apenas para visualização local (não há upload para servidor). | - Uploads de arquivos não enviam dados para servidores externos.<br>- Apenas imagens e vídeos são aceitos como anexos. |
+| RS-001   | Os arquivos anexados são apenas para visualização local (não há upload para servidor). | - Uploads de arquivos não enviam dados para servidores externos.<br>- Apenas imagens e vídeos são aceitos como anexos. |
 
 ---
 

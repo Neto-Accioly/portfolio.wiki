@@ -16,7 +16,7 @@ O **épico** deste ciclo é validar as principais funcionalidades do sistema **J
 
 | Código   | User Story / Funcionalidade                           | Requisito Relacionado | Esforço |
 |----------|-------------------------------------------------------|-----------------------|---------|
-| US01     | Criar Tarefa no Kanban                                | REQ-002               | Médio   |
+| US01     | Criar Tarefa no quadro Kanban                                | REQ-002               | Médio   |
 | US02     | Mover Tarefa entre Colunas                            | REQ-002               | Médio   |
 | US03     | Editar/Excluir Tarefa                                 | REQ-003, REQ-012      | Médio   |
 | US04     | Visualizar Detalhes da Tarefa em Modal                | REQ-002, REQ-003      | Médio   |
@@ -45,10 +45,10 @@ O **épico** deste ciclo é validar as principais funcionalidades do sistema **J
 
 ### Exemplo de Condições de Teste por User Story
 
-#### US01 – Criar Tarefa no Kanban (REQ-002)
+#### US01 – Criar Tarefa no quadro Kanban (REQ-002)
 | ID   | Condição                                                                 | Resultado Esperado                                                     | Camada   |
 |------|--------------------------------------------------------------------------|------------------------------------------------------------------------|----------|
-| CT01 | Usuário preenche título, descrição, prioridade e tipo em formulário      | Nova tarefa criada e exibida na coluna *Backlog*                       | Frontend |
+| CT01 | Usuário preenche título, descrição e prioridade em formulário      | Nova tarefa criada e exibida na coluna *Backlog*                       | Frontend |
 
 #### US02 – Mover Tarefa entre Colunas (REQ-002)
 | ID   | Condição                                                   | Resultado Esperado                                 | Camada   |

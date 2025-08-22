@@ -155,7 +155,7 @@ O **épico** deste ciclo é validar as principais funcionalidades do sistema **J
 
 ## 8. Defeitos Conhecidos
 
-[(Defeito conhecido até o momento)](https://github.com/Neto-Accioly/portfolio/wiki/Reporte-de-defeitos)
+[(Acesse aqui os defeito reportados até o momento)](https://github.com/Neto-Accioly/portfolio/wiki/Reporte-de-defeitos)
 
 ---
 

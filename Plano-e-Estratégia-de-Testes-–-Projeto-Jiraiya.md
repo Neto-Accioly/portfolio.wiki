@@ -138,7 +138,7 @@ O **épico** deste ciclo é validar as principais funcionalidades do sistema **J
 
 | Dado                 | Tipo                       | Exemplos de Valores                                     | Responsável | Status     |
 |----------------------|----------------------------|--------------------------------------------------------|-------------|------------|
-| Título da Tarefa     | String (até 100)           | "Implementar login", "Corrigir bug do quadro Kanban"          | QA          | Disponível |
+| Título da Tarefa     | String (até 100)           | "Implementar agenda para reuniões pra centralização das minhas atividades diárias, ainda em análise"          | QA          | Disponível |
 | Descrição da Tarefa  | Texto livre                | "Usuário deve conseguir logar com e-mail/senha válidos"| QA          | Disponível |
 | Prioridade da Tarefa | Enum (Baixa, Média, Alta)  | Baixa, Média, Alta                                     | QA          | Disponível |
 | Tipo da Tarefa       | Enum (Feature, Bug, Teste) | Feature, Bug, Teste                                    | QA          | Disponível |

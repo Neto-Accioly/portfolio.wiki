@@ -127,7 +127,6 @@ Minha missão com o Jiraiya vai além do desenvolvimento: ele será meu laborat�
     - Atalhos e dicas rápidas devem estar visíveis para facilitar a navegação.
 
 12. **Segurança e Privacidade:**  
-    - O sistema não armazena dados sensíveis.
     - Anexos são apenas para visualização local, não havendo upload para servidores externos.
     - Apenas arquivos de imagem e vídeo são aceitos como anexos.
 
@@ -138,8 +137,8 @@ Minha missão com o Jiraiya vai além do desenvolvimento: ele será meu laborat�
 
 ## User Stories
 
-- **Como** usuário, **quero** criar tarefas com título, prioridade e tipo, **para** organizar o trabalho no Kanban.
-- **Como** usuário, **quero** mover tarefas entre colunas do Kanban via drag & drop, **para** refletir o progresso do trabalho.
+- **Como** usuário, **quero** criar tarefas com título, prioridade e tipo, **para** organizar o trabalho no quadro Kanban.
+- **Como** usuário, **quero** mover tarefas entre colunas do quadro Kanban via drag & drop, **para** refletir o progresso do trabalho.
 - **Como** usuário, **quero** editar e excluir tarefas, **para** manter o quadro sempre atualizado.
 - **Como** usuário, **quero** adicionar, editar e excluir comentários (com anexos) em tarefas, **para** registrar discussões e informações relevantes.
 - **Como** usuário, **quero** documentar, editar e excluir casos de teste em cada tarefa, **para** garantir a qualidade das entregas.

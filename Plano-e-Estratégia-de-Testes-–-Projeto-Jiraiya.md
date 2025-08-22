@@ -90,7 +90,7 @@ O **épico** deste ciclo é validar as principais funcionalidades do sistema **J
 
 | Explore                                                                 | Com                                                      | Para                                                                 |
 |-------------------------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------------------|
-| Criação, movimentação, edição e exclusão de tarefas no Kanban           | Diferentes combinações de status e interações no quadro  | Validar que o fluxo de gerenciamento de tarefas atende aos requisitos (REQ-002, REQ-003, REQ-012) |
+| Criação, movimentação, edição e exclusão de tarefas no quadro Kanban           | Diferentes combinações de status e interações no quadro  | Validar que o fluxo de gerenciamento de tarefas atende aos requisitos (REQ-002, REQ-003, REQ-012) |
 | Detalhamento da tarefa, comentários e anexos                            | Diferentes tipos de arquivos, tamanhos e formatos de texto | Verificar usabilidade, consistência e integridade das informações (REQ-004, REQ-016) |
 | Criação, edição e exclusão de casos de teste na documentação            | Diferentes níveis de detalhamento e versões dos testes   | Avaliar rastreabilidade e manutenção das evidências de QA (REQ-005, REQ-014) |
 | Fluxo de bugs, incluindo anexos de imagens e vídeos                     | Diferentes navegadores e dispositivos                    | Validar clareza do ciclo de vida do bug e robustez do processo de registro (REQ-001, REQ-006, REQ-011, REQ-015) |
@@ -106,7 +106,7 @@ O **épico** deste ciclo é validar as principais funcionalidades do sistema **J
 
 | Tipo             | Teste                                                                   | Requisito Relacionado | Resultado Esperado                                                                 |
 |------------------|-------------------------------------------------------------------------|-----------------------|-----------------------------------------------------------------------------------|
-| Performance      | Arrastar 100+ tarefas no Kanban                                         | REQ-002               | Sistema responde sem travamentos perceptíveis                                     |
+| Performance      | Arrastar 100+ tarefas no quadro Kanban                                         | REQ-002               | Sistema responde sem travamentos perceptíveis                                     |
 | Performance      | Abertura do dashboard com 200+ tarefas registradas                      | REQ-007               | Dashboard carrega métricas em < 3 segundos                                        |
 | Usabilidade      | Criação de tarefa por usuário iniciante                                 | REQ-002, RU-001       | Usuário entende processo sem necessidade de manual                                |
 | Compatibilidade  | Acessar sistema em navegadores (Chrome, Firefox, Edge, Safari)          | REQ-018               | Mesma funcionalidade e layout preservado                                          |
@@ -138,7 +138,7 @@ O **épico** deste ciclo é validar as principais funcionalidades do sistema **J
 
 | Dado                 | Tipo                       | Exemplos de Valores                                     | Responsável | Status     |
 |----------------------|----------------------------|--------------------------------------------------------|-------------|------------|
-| Título da Tarefa     | String (até 100)           | "Implementar login", "Corrigir bug do Kanban"          | QA          | Disponível |
+| Título da Tarefa     | String (até 100)           | "Implementar login", "Corrigir bug do quadro Kanban"          | QA          | Disponível |
 | Descrição da Tarefa  | Texto livre                | "Usuário deve conseguir logar com e-mail/senha válidos"| QA          | Disponível |
 | Prioridade da Tarefa | Enum (Baixa, Média, Alta)  | Baixa, Média, Alta                                     | QA          | Disponível |
 | Tipo da Tarefa       | Enum (Feature, Bug, Teste) | Feature, Bug, Teste                                    | QA          | Disponível |

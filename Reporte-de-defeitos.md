@@ -16,3 +16,6 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 | **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Windows 11                                 |
 | **Rastreabilidade**  | [[CT02] – Editar Tarefa](https://github.com/Neto-Accioly/portfolio/wiki/Casos-de-teste) <br> [[TE01] - Testes Exploratórios](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[REQ-003] –  Funcionalidade: Edição de Tarefas](https://github.com/Neto-Accioly/portfolio/wiki#requisitos)                   |
 | **Status**           | Aberto                                                                                        |
+
+
+### Obs: 3 Bugs encontrados, estou documentando...✍🏻🐞

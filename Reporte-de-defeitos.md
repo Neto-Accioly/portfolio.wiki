@@ -14,7 +14,7 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 | **Prioridade**       | Média                                                                                         |
 | **Severidade**       | Baixa                                                                                         |
 | **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Windows 11                                 |
-| **Rastreabilidade**  | [[CT02] – Editar Tarefa](https://github.com/Neto-Accioly/portfolio/wiki/Casos-de-teste) <br> [[TE01] - Testes Exploratórios](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[REQ-003] –  Funcionalidade: Edição de Tarefas](https://github.com/Neto-Accioly/portfolio/wiki#requisitos)                   |
+| **Rastreabilidade**  | [[TE01] - Testes Exploratórios](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[CT02] – Editar Tarefa](https://github.com/Neto-Accioly/portfolio/wiki/Casos-de-teste) <br> [[REQ-003] –  Funcionalidade: Edição de Tarefas](https://github.com/Neto-Accioly/portfolio/wiki#requisitos)                   |
 | **Status**           | Aberto                                                                                        |
 
 ---
@@ -35,5 +35,5 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 | **Prioridade**       | Alta                                                                                          |
 | **Severidade**       | Média                                                                                         |
 | **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Android 14 / iOS 17                                |
-| **Rastreabilidade**  | [[TE02] - Teste Exploratórios (Responsividade)](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[REQ-002] – Funcionalidade: Visualização do Kanban](https://github.com/Neto-Accioly/portfolio/wiki#requisitos) |
+| **Rastreabilidade**  | [[TE02] - Teste Exploratórios (Responsividade)](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[CT19] – Responsividade e Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki/Casos-de-teste#ct19--responsividade-e-acessibilidade) <br> [[REQ-018] — Funcionalidade: Responsividade e Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki#requisitos) |
 | **Status**           | Aberto                                                                                        |

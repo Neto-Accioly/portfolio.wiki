@@ -182,7 +182,7 @@ Evidencia: [(Vídeo)](https://jam.dev/c/636830be-fcd3-4511-b34f-b2fc73545707)
 
 ---
 
-# Relatório de Sessão do Teste Exploratório - [TE03]
+# Relatório de Sessão do Teste Exploratório - [TE04]
 
 Inspirado no artigo de John Bach sobre *Session-Based Test Management* (2001)
 

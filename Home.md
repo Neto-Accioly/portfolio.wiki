@@ -41,6 +41,7 @@ Minha missão com o Jiraiya vai além do desenvolvimento: ele será meu laborat�
 | RNF-003  | O código deve ser organizado, com separação clara entre estrutura, estilo e lógica. | - HTML, CSS e JS estão separados em arquivos distintos.<br>- Não há código misturado entre camadas.   |
 | RNF-004  | O sistema deve ser fácil de usar, com feedback visual para ações do usuário. | - Todas as ações (criar, editar, excluir, mover) exibem feedback visual imediato.<br>- Modais, tooltips e mensagens de confirmação são utilizados. |
 | RNF-005  | O sistema deve ser facilmente extensível para novas funcionalidades.       | - Novas colunas, campos ou fluxos podem ser adicionados sem reescrever o sistema.<br>- Estrutura modular e comentada. |
+| RNF-006  | O sistema deve apresentar performance otimizada em ambiente desktop.       | - **First Contentful Paint (FCP) ≤ 1s** e **Largest Contentful Paint (LCP) ≤ 1s**.<br>- **Total Blocking Time (TBT) ≤ 200ms** e ausência de long tasks acima de 50ms.<br>- Arquivos JS e CSS minificados, com no máximo **1MB** transferido.<br>- Recursos servidos via **HTTP/2 ou superior**, com **compressão (Gzip/Brotli)** e cache eficiente.<br>- Navegação entre páginas deve utilizar **Back/Forward Cache** para maior fluidez. |
 
 ---
 

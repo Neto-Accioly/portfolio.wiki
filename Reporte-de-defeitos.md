@@ -100,3 +100,25 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 | **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Windows 11                                |
 | **Rastreabilidade**  | [[TE03] - Teste Exploratórios (Acessibilidade)](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[CT19] – Responsividade e Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki/Casos-de-teste#ct19--responsividade-e-acessibilidade) <br> [[REQ-018] – Responsividade e Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki#requisitos) |
 | **Status**           | Aberto                                                                                        |
+
+---
+
+# Defeito (DEF-006)
+
+Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
+
+| Campo                | Descrição                                                                                      |
+|----------------------|------------------------------------------------------------------------------------------------|
+| **ID**               | DEF-006                                                                                        |
+| **Título**           | Gargalos de performance causados por JavaScript pesado e recursos não otimizados                |
+| **Testador**         | Neto Accioly                                                                                   |
+| **Data e Hora**      | 26/08/2025 15:10                                                                               |
+| **Resultado Esperado** | A aplicação deve carregar em tempo otimizado, com baixa execução de JS, uso de HTTP/2, compressão e cache eficiente para melhorar a experiência do usuário. |
+| **Resultado Atual**  | Foram identificados **1,5s de execução JavaScript**, **8 long tasks**, arquivos **JS/CSS não minificados (~2,8MB)**, ausência de **HTTP/2**, falta de **text compression (95KiB)** e cache ineficiente. Isso gera bloqueios na thread principal e navegação mais lenta. |
+| **Evidências**       | [[Vídeo]](https://jam.dev/c/8b455c44-3564-4329-9bc2-0eb67b7d2a5e) <br> Relatório Lighthouse (exporte em HTML/PDF) |
+| **Prioridade**       | Média                                                                                           |
+| **Severidade**       | Média                                                                                           |
+| **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Windows 11 |
+| **Rastreabilidade**  | [[TE04] - Teste Exploratórios (Performance)](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[CT20] – Performance em Desktop](https://github.com/Neto-Accioly/portfolio/wiki/Casos-de-teste#ct20--performance-em-desktop) <br> [[RNF-006] – Requisitos Não Funcionais (Performance)](https://github.com/Neto-Accioly/portfolio/wiki#2-requisitos-n%C3%A3o-funcionais) |
+| **Status**           | Aberto                                                                                         |
+

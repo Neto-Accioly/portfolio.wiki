@@ -440,3 +440,38 @@ Baseado na ISO-29119-3.
 - Sistema acessível e usável em qualquer dispositivo e por qualquer usuário.
 
 ---
+
+## CT20 – Performance em Desktop 
+ 
+**ID:** CT20  
+**Título do cenário de teste:** Validar performance do Kanban do Jiraiya em ambiente desktop  
+**Rastreabilidade:** REQ-021 — Funcionalidade: Requisitos de Performance  
+**Prioridade:** Alta  
+
+---
+
+**Pré-Condições:**
+
+- Ambiente configurado com Chrome Versão 139.0.7258.128 (64 bits, Windows 11).  
+- Conexão estável de rede.  
+- Acesso à aplicação Kanban do Jiraiya.  
+- Ferramenta **Lighthouse** disponível para auditoria de performance.  
+
+---
+
+**Passos:**
+
+| Ação | Resultado Esperado |
+|------|--------------------|
+| Passo 1: Abrir o sistema Kanban em ambiente desktop | Página carregada em até **1s para FCP e LCP**, com renderização rápida dos principais elementos. |
+| Passo 2: Executar auditoria no Lighthouse focada em *Performance* | **TBT ≤ 200ms** e ausência de long tasks acima de 50ms. |
+| Passo 3: Verificar uso de recursos (JS/CSS) | Arquivos minificados e sem código não utilizado (JS/CSS ≤ 1MB no total). |
+| Passo 4: Validar compressão e cache | Assets estáticos servidos com **Gzip ou Brotli** e cache definido corretamente. |
+| Passo 5: Validar protocolo de rede | Requisições servidas via **HTTP/2 ou HTTP/3**. |
+| Passo 6: Navegar entre páginas utilizando back/forward | Restauração rápida via **Back/Forward Cache**, sem recarregar completamente a aplicação. |
+
+---
+
+### Pós-Condições:
+- Aplicação otimizada, com baixa execução de JavaScript, carregamento eficiente e experiência fluida para o usuário.  
+- Métrica de performance no Lighthouse com nota **≥ 95**.  

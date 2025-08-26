@@ -17,5 +17,23 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 | **Rastreabilidade**  | [[CT02] – Editar Tarefa](https://github.com/Neto-Accioly/portfolio/wiki/Casos-de-teste) <br> [[TE01] - Testes Exploratórios](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[REQ-003] –  Funcionalidade: Edição de Tarefas](https://github.com/Neto-Accioly/portfolio/wiki#requisitos)                   |
 | **Status**           | Aberto                                                                                        |
 
+---
 
-### Obs: 3 Bugs encontrados, estou documentando...✍🏻🐞
+# Defeito (DEF-002)
+
+Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
+
+| Campo                | Descrição                                                                                      |
+|----------------------|-----------------------------------------------------------------------------------------------|
+| **ID**               | DEF-002                                                                                       |
+| **Título**           | Layout do Kanban quebra em dispositivos mobile/tablet, deslocando colunas para o final da página |
+| **Testador**         | Neto Accioly                                                                                  |
+| **Data e Hora**      | 26/08/2025 10:15                                                                              |
+| **Resultado Esperado** | O layout do Kanban deve se ajustar de forma responsiva, exibindo as colunas de forma organizada em dispositivos mobile e tablet. |
+| **Resultado Atual**  | Em mobile/tablet, as colunas do Kanban quebram e são deslocadas para o final da página, obrigando o usuário a rolar excessivamente para visualizar as tarefas. |
+| **Evidências**       | [Vídeo](https://jam.dev/c/79753bdc-4935-4ad4-933b-23eb31c072aa)                                              |
+| **Prioridade**       | Alta                                                                                          |
+| **Severidade**       | Média                                                                                         |
+| **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Android 14 / iOS 17                                |
+| **Rastreabilidade**  | [[TE02] - Teste Exploratórios (Responsividade)](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[REQ-002] – Funcionalidade: Visualização do Kanban](https://github.com/Neto-Accioly/portfolio/wiki#requisitos) |
+| **Status**           | Aberto                                                                                        |

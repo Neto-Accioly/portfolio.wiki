@@ -55,7 +55,7 @@
 
 ----
 
-# Proposta de Melhoria - [PM02]
+# Proposta de Melhoria - [PM02] 
 [Formato de documentação inspirada no artigo de John Bach sobre Session-Based Test Management (2001)](https://www.satisfice.com/download/session-based-test-management)  
 
 ---
@@ -68,52 +68,74 @@
 ---
 
 ## Test Charter
-- **Explore:** a acessibilidade dos elementos do formulário de criação/edição de tarefas  
-- **Com:** ferramentas automáticas (axe accessibility) e inspeção manual com atributos semânticos  
-- **Para descobrir:** se os campos possuem nomes acessíveis que auxiliem usuários de leitores de tela  
+- **Explore:** a acessibilidade dos elementos da interface relacionados a botões e formulários  
+- **Com:** ferramenta **axe accessibility** e inspeção manual  
+- **Para descobrir:** se todos os elementos interativos possuem nomes acessíveis que auxiliem usuários de leitores de tela  
 
 ---
 
 ## Tamanho da Sessão
-- **Duração:** 15 minutos  
+- **Duração:** 20 minutos  
 
 ---
 
 ## Notas
-- **(I)** O campo `select` de prioridade é renderizado corretamente e permite a seleção entre as opções *Alta*, *Média* e *Baixa*.  
-- **(R)** O elemento `select` (`id="taskPriority"`) não possui um nome acessível: não há `<label>` associado nem atributos `aria-label` ou `aria-labelledby`.  
-- **(R)** Usuários de leitores de tela não recebem contexto sobre o que esse campo representa, comprometendo a usabilidade e a conformidade com diretrizes de acessibilidade (WCAG 2.1).  
+- **(I)** O formulário de tarefas apresenta opções de prioridade funcionais (Alta, Média, Baixa).  
+- **(R)** O campo `select` de prioridade (`id="taskPriority"`) não possui nome acessível.  
+- **(R)** O botão `video-annotations-button` não contém texto visível nem atributos alternativos (`aria-label`, `title` etc.).  
+- **(R)** O botão `video-blur-button` também não possui texto visível nem atributos alternativos.  
+- **(R)** Esses elementos, sem nomes acessíveis, dificultam a navegação e compreensão por leitores de tela, ferindo critérios de acessibilidade da WCAG 2.1 (SC 1.1.1 e 4.1.2).  
 
 > (*) Podem ser **(I)**nformações ou **(R)**iscos.  
 
 ---
 
 ## Defeitos / Proposta de Melhoria
-- **Descrição:** O campo `select` de prioridade não possui nome acessível, dificultando a identificação por tecnologias assistivas.  
-- **Evidência:** Relatório do **axe accessibility** retornando o alerta:  
-  > *"Ensure select element has an accessible name"*  
+### Defeito 1 – Select sem nome acessível
+- **Descrição:** O campo `select` de prioridade não possui nome acessível.  
+- **Evidência:** Relatório do **axe accessibility** → *"Ensure select element has an accessible name"*.  
 - **Sugestão de Melhoria:**  
-  Associar um nome acessível ao campo `select`, utilizando uma das abordagens:  
-  - **Alternativa 1 (recomendada):** incluir um `<label>` explícito vinculado ao `id` do `select`.  
-    ```html
-    <label for="taskPriority">Prioridade da tarefa</label>
-    <select id="taskPriority" required>
-      <option value="Alta">Alta</option>
-      <option value="Média" selected>Média</option>
-      <option value="Baixa">Baixa</option>
-    </select>
-    ```
-  - **Alternativa 2:** utilizar atributo `aria-label="Prioridade da tarefa"`.  
-  - **Alternativa 3:** utilizar `aria-labelledby` apontando para outro elemento que contenha a descrição.  
+  - Adicionar `<label>` associado ao `id` do select.  
+  - Alternativamente, incluir `aria-label` ou `aria-labelledby`.  
 
-- **Benefícios Esperados:**  
-  - Melhor suporte a leitores de tela.  
-  - Conformidade com diretrizes **WCAG 2.1** (Success Criterion 1.3.1 e 4.1.2).  
-  - Inclusão de pessoas com deficiência visual, garantindo acessibilidade e usabilidade universal.  
+---
+
+### Defeito 2 – Botão `video-annotations-button` sem texto acessível
+- **Descrição:** O botão `video-annotations-button` não possui texto ou rótulo para leitores de tela.  
+- **Evidência:** Relatório do **axe accessibility** → *"Ensure buttons have discernible text"*.  
+- **Sugestão de Melhoria:**  
+  - Incluir texto interno descritivo.  
+    ```html
+    <button type="button" data-testid="video-annotations-button">
+      Anotações de Vídeo
+    </button>
+    ```
+  - Caso não seja possível texto visível, usar `aria-label="Anotações de vídeo"`.  
+
+---
+
+### Defeito 3 – Botão `video-blur-button` sem texto acessível
+- **Descrição:** O botão `video-blur-button` não possui texto ou rótulo para leitores de tela.  
+- **Evidência:** Relatório do **axe accessibility** → *"Ensure buttons have discernible text"*.  
+- **Sugestão de Melhoria:**  
+  - Incluir texto interno descritivo.  
+    ```html
+    <button type="button" data-testid="video-blur-button">
+      Desfocar Vídeo
+    </button>
+    ```
+  - Alternativamente, usar `aria-label="Desfocar vídeo"`.  
+
+---
+
+## Benefícios Esperados
+- Melhor experiência para usuários de leitores de tela.  
+- Conformidade com diretrizes **WCAG 2.1** (Success Criterion 1.1.1, 1.3.1 e 4.1.2).  
+- Inclusão digital e maior aderência a requisitos legais e boas práticas de acessibilidade.  
 
 ---
 
 ## Perguntas
-- Existe alguma padronização interna definida para garantir nomes acessíveis em elementos de formulário?  
-- O time de desenvolvimento está considerando a **acessibilidade digital** como parte do escopo principal da aplicação ou apenas como melhoria incremental?  
-
+- Existe uma diretriz interna para garantir **texto acessível em todos os botões**?  
+- Há padronização para o uso de `label` e `aria-label` nos formulários?  
+- O time já avalia acessibilidade como parte das **definições de pronto (DoD)** nas entregas?  

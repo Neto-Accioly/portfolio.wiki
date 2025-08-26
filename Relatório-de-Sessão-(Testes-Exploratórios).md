@@ -179,3 +179,82 @@ Evidencia: [(Vídeo)](https://jam.dev/c/636830be-fcd3-4511-b34f-b2fc73545707)
 - Existe uma diretriz interna para garantir **texto acessível em todos os botões**?  
 - Há padronização para o uso de `label` e `aria-label` nos formulários?  
 - O time já avalia acessibilidade como parte das **definições de pronto (DoD)** nas entregas?  
+
+---
+
+# Relatório de Sessão do Teste Exploratório - [TE03]
+
+Inspirado no artigo de John Bach sobre *Session-Based Test Management* (2001)
+
+---
+
+## Informações da Sessão
+**ID** | **Data e Hora do Início** | **Nome do Testador** | **Módulo**  
+--- | --- | --- | ---  
+PM02 | 26 de Agosto de 2025 | Neto Accioly | Kanban do Jiraiya – Performance  
+
+---
+
+## Test Charter
+- **Explore:** a performance e os gargalos do Kanban do Jiraiya em ambiente desktop  
+- **Com:** auditoria automatizada via Lighthouse  
+- **Para descobrir:** quais fatores técnicos estão prejudicando o tempo de resposta e a experiência do usuário  
+
+---
+
+## Tamanho da Sessão
+**Duração:** 15 minutos  
+
+---
+
+## Notas
+
+- (I) O carregamento inicial é rápido, com **First Contentful Paint – FCP (0.4s)** *(tempo até o primeiro elemento visível da página aparecer na tela)* e **Largest Contentful Paint – LCP (0.4s)** *(tempo até o maior elemento visível da página carregar)* dentro dos parâmetros recomendados.  
+
+- (I) O **Speed Index (0.7s)** *(velocidade percebida do carregamento da página para o usuário)* também indica bom desempenho no início da renderização.  
+
+- (R) O **Total Blocking Time – TBT (280ms)** *(tempo total em que a thread principal ficou bloqueada por scripts, impedindo interações do usuário)* é um ponto de atenção, sugerindo que JavaScript está pesando no carregamento.  
+
+- (R) O relatório apontou **1,5s de tempo de execução de JavaScript** *(tempo total gasto processando JS)* e **8 long tasks** *(tarefas com mais de 50ms bloqueando a thread principal)*.  
+
+- (R) Foram identificados arquivos com **JavaScript e CSS não minificados** *(sem compactação, aumentando o tamanho dos arquivos)*, além de **código não utilizado (~2,8MB)** *(recursos baixados mas não executados)*, impactando a performance.  
+
+- (R) Recursos não estão sendo servidos via **HTTP/2 (3 requisições)** *(protocolo que permite requisições mais rápidas e paralelas em comparação ao HTTP/1.1)*.  
+
+- (R) Falta de **text compression (95KiB)** *(compressão de arquivos, como Gzip ou Brotli, para reduzir tamanho na rede)* e **cache eficiente em assets estáticos** *(ausência de política de cache que evite downloads repetidos)* prejudica reuso e velocidade.  
+
+- (R) A aplicação evita o **back/forward cache restoration** *(mecanismo do navegador que reaproveita páginas ao voltar/avançar, acelerando a navegação)*, o que pode gerar lentidão entre páginas.  
+
+> (*) Podem ser **(I)**nformações ou **(R)**iscos.  
+
+---
+
+## Comportamentos inconsistentes
+- **Descrição:** Bloqueios na thread principal e recursos mal otimizados reduzem a performance da aplicação.  
+- **Tipo de comportamento:** Risco de desempenho  
+- **Evidência:[Vídeo](https://jam.dev/c/8b455c44-3564-4329-9bc2-0eb67b7d2a5e) ** (Exporte o Relatório do Lighthouse)   
+
+---
+
+## Sugestão de Ajuste
+- Reduzir execução de JavaScript → dividir bundles e remover código não utilizado.  
+- Minificar e comprimir arquivos (JS/CSS) → aplicar Gzip ou Brotli.  
+- Habilitar HTTP/2 → otimizar requisições paralelas.  
+- Melhorar cache policy → definir headers adequados para assets estáticos.  
+- Evitar render-blocking resources → aplicar async/defer em scripts não críticos.  
+
+---
+
+## Benefícios Esperados
+- Redução do tempo de bloqueio da thread principal.  
+- Carregamento mais rápido em dispositivos de baixa performance.  
+- Melhor nota de performance no Lighthouse (alvo: >95).  
+- Melhor experiência de navegação, principalmente em redes móveis.  
+
+---
+
+## Perguntas
+1. O carregamento otimizado para mobile está previsto como prioridade de performance?  
+2. Existe plano de migração para HTTP/2/3 em produção?  
+3. A equipe já adota ferramentas de análise de bundles (como Webpack Bundle Analyzer ou Source Map Explorer) para reduzir JS não utilizado?  
+

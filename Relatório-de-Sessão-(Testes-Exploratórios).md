@@ -1,4 +1,4 @@
-# Relatório de Sessão  
+# Relatório de Sessão do Teste Exploratório - [TE01] 
 [Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)
 ](https://www.satisfice.com/download/session-based-test-management)  
 
@@ -32,8 +32,9 @@ Evidencia: [(Vídeo)](https://jam.dev/c/636830be-fcd3-4511-b34f-b2fc73545707)
 
 ----
 
-# Proposta de Melhoria - [PM01] 
-[Formato de documentação inspirada no artigo de John Bach sobre Session-Based Test Management (2001)](https://www.satisfice.com/download/session-based-test-management)  
+# Relatório de Sessão do Teste Exploratório - [TE02] 
+[Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)
+](https://www.satisfice.com/download/session-based-test-management)  
 
 ---
 
@@ -89,8 +90,9 @@ Evidencia: [(Vídeo)](https://jam.dev/c/636830be-fcd3-4511-b34f-b2fc73545707)
 
 ----
 
-# Proposta de Melhoria - [PM02] 
-[Formato de documentação inspirada no artigo de John Bach sobre Session-Based Test Management (2001)](https://www.satisfice.com/download/session-based-test-management)  
+# Relatório de Sessão do Teste Exploratório - [TE03] 
+[Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)
+](https://www.satisfice.com/download/session-based-test-management)  
 
 ---
 

@@ -232,7 +232,7 @@ PM02 | 26 de Agosto de 2025 | Neto Accioly | Kanban do Jiraiya – Performance
 ## Comportamentos inconsistentes
 - **Descrição:** Bloqueios na thread principal e recursos mal otimizados reduzem a performance da aplicação.  
 - **Tipo de comportamento:** Risco de desempenho  
-- **Evidência:[Vídeo](https://jam.dev/c/8b455c44-3564-4329-9bc2-0eb67b7d2a5e) ** (Exporte o Relatório do Lighthouse)   
+- **Evidência:** [Vídeo](https://jam.dev/c/8b455c44-3564-4329-9bc2-0eb67b7d2a5e) (Exporte o Relatório do Lighthouse)   
 
 ---
 

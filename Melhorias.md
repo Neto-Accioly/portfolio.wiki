@@ -1,5 +1,5 @@
-# 📋 Proposta de Melhoria  
-[Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)](https://www.satisfice.com/download/session-based-test-management)  
+# Proposta de Melhoria  
+[Formato de documentação inspirada no artigo de John Bach sobre Session-Based Test Management (2001)](https://www.satisfice.com/download/session-based-test-management)  
 
 ---
 

@@ -68,10 +68,11 @@ Evidencia: [(Vídeo)](https://jam.dev/c/636830be-fcd3-4511-b34f-b2fc73545707)
 
 ---
 
-## Defeitos / Proposta de Melhoria
-- **Descrição:** O layout do Kanban não se adapta corretamente em dispositivos mobile/tablet, quebrando as colunas e deslocando-as para o final da página.  
+## Comportamentos inconsistentes
+- **Descrição:** O layout do Kanban não se adapta corretamente em dispositivos mobile/tablet, quebrando as colunas e deslocando-as para o final da página.
+- **Tipo de comportamento:** Defeito  
 - **Evidência:** [Vídeos](https://jam.dev/c/79753bdc-4935-4ad4-933b-23eb31c072aa)  
-- **Sugestão de Melhoria:**  
+- **Sugestão de Ajuste:**  
   Implementar um layout responsivo para o Kanban, garantindo que as colunas sejam exibidas corretamente em telas menores.  
   - Alternativa 1: Aplicar **scroll horizontal**.  
   - Alternativa 2: Adaptar a visualização em formato de lista vertical.  
@@ -126,20 +127,22 @@ Evidencia: [(Vídeo)](https://jam.dev/c/636830be-fcd3-4511-b34f-b2fc73545707)
 
 ---
 
-## Defeitos / Proposta de Melhoria
-### Defeito 1 – Select sem nome acessível
-- **Descrição:** O campo `select` de prioridade não possui nome acessível.  
-- **Evidência:** Relatório do **axe accessibility** → *"Ensure select element has an accessible name"*.  
-- **Sugestão de Melhoria:**  
+## Comportamentos inconsistentes
+### Inconsistência – Select sem nome acessível
+- **Descrição:** O campo `select` de prioridade não possui nome acessível. 
+- **Tipo de comportamento:** Melhoria
+- **Evidência:[Vídeo](https://jam.dev/c/eb1e707a-2f07-4980-b5f3-a9f55c179e4e)** Relatório do **axe accessibility** → *"Ensure select element has an accessible name"*.  
+- **Sugestão de ajuste:**  
   - Adicionar `<label>` associado ao `id` do select.  
   - Alternativamente, incluir `aria-label` ou `aria-labelledby`.  
 
 ---
 
-### Defeito 2 – Botão `video-annotations-button` sem texto acessível
-- **Descrição:** O botão `video-annotations-button` não possui texto ou rótulo para leitores de tela.  
-- **Evidência:** Relatório do **axe accessibility** → *"Ensure buttons have discernible text"*.  
-- **Sugestão de Melhoria:**  
+### Inconsistência 2 – Botão `video-annotations-button` sem texto acessível
+- **Descrição:** O botão `video-annotations-button` não possui texto ou rótulo para leitores de tela.
+- **Tipo de comportamento:** Melhoria  
+- **Evidência:[Vídeo](https://jam.dev/c/eb1e707a-2f07-4980-b5f3-a9f55c179e4e)** Relatório do **axe accessibility** → *"Ensure buttons have discernible text"*.  
+- **Sugestão de Ajuste:**  
   - Incluir texto interno descritivo.  
     ```html
     <button type="button" data-testid="video-annotations-button">
@@ -150,10 +153,11 @@ Evidencia: [(Vídeo)](https://jam.dev/c/636830be-fcd3-4511-b34f-b2fc73545707)
 
 ---
 
-### Defeito 3 – Botão `video-blur-button` sem texto acessível
-- **Descrição:** O botão `video-blur-button` não possui texto ou rótulo para leitores de tela.  
-- **Evidência:** Relatório do **axe accessibility** → *"Ensure buttons have discernible text"*.  
-- **Sugestão de Melhoria:**  
+### Inconsistência 3 – Botão `video-blur-button` sem texto acessível
+- **Descrição:** O botão `video-blur-button` não possui texto ou rótulo para leitores de tela.
+- **Tipo de comportamento:** Melhoria  
+- **Evidência:[Vídeo](https://jam.dev/c/eb1e707a-2f07-4980-b5f3-a9f55c179e4e)** Relatório do **axe accessibility** → *"Ensure buttons have discernible text"*.  
+- **Sugestão de Ajuste:**  
   - Incluir texto interno descritivo.  
     ```html
     <button type="button" data-testid="video-blur-button">

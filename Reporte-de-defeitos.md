@@ -10,7 +10,7 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 | **Data e Hora**      | 21/08/2025 21:32                                                                              |
 | **Resultado Esperado** | Ao clicar fora do menu rápido da tarefa (.menu-trigger), o menu deveria ser fechado automaticamente. |
 | **Resultado Atual**  | O menu rápido da tarefa permanece aberto mesmo após clicar fora do botão, obrigando o usuário a clicar novamente no botão para fechar. |
-| **Evidências**       | [(Vídeo)](https://jam.dev/c/636830be-fcd3-4511-b34f-b2fc73545707)                                              |
+| **Evidências**       | [[Vídeo]](https://jam.dev/c/636830be-fcd3-4511-b34f-b2fc73545707)                                              |
 | **Prioridade**       | Alta                                                                                         |
 | **Severidade**       | Média                                                                                         |
 | **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Windows 11                                 |
@@ -31,7 +31,7 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 | **Data e Hora**      | 26/08/2025 10:15                                                                              |
 | **Resultado Esperado** | O layout do Kanban deve se ajustar de forma responsiva, exibindo as colunas de forma organizada em dispositivos mobile e tablet. |
 | **Resultado Atual**  | Em mobile/tablet, as colunas do Kanban quebram e são deslocadas para o final da página, obrigando o usuário a rolar excessivamente para visualizar as tarefas. |
-| **Evidências**       | [Vídeo](https://jam.dev/c/79753bdc-4935-4ad4-933b-23eb31c072aa)                                              |
+| **Evidências**       | [[Vídeo]](https://jam.dev/c/79753bdc-4935-4ad4-933b-23eb31c072aa)                                              |
 | **Prioridade**       | Media                                                                                          |
 | **Severidade**       | Baixa                                                                                         |
 | **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Android 14 / iOS 17                                |
@@ -52,11 +52,11 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 | **Data e Hora**      | 26/08/2025 14:20                                                                              |
 | **Resultado Esperado** | O campo Select deve possuir um nome acessível (via `<label>`, `aria-label` ou `aria-labelledby`) para que leitores de tela possam informar o contexto ao usuário. |
 | **Resultado Atual**  | O campo Select de prioridade (`id="taskPriority"`) não possui rótulo associado nem atributos alternativos, impedindo que tecnologias assistivas identifiquem sua função. |
-| **Evidências**       | [Vídeo](https://jam.dev/c/eb1e707a-2f07-4980-b5f3-a9f55c179e4e) Relatório do **axe accessibility**: *"Ensure select element has an accessible name"* |
+| **Evidências**       | [[Vídeo]](https://jam.dev/c/eb1e707a-2f07-4980-b5f3-a9f55c179e4e) Relatório do **axe accessibility**: *"Ensure select element has an accessible name"* |
 | **Prioridade**       | Baixa                                                                                          |
 | **Severidade**       | Baixa                                                                                          |
 | **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Windows 11                                |
-| **Rastreabilidade**  | [[TE03] - Teste Exploratórios (Acessibilidade)](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[REQ-004] – Requisito de Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki#requisitos) |
+| **Rastreabilidade**  | [[TE03] - Teste Exploratórios (Acessibilidade)](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[CT19] – Responsividade e Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki/Casos-de-teste#ct19--responsividade-e-acessibilidade) <br> [[REQ-018] – Responsividade e Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki#requisitos) |
 | **Status**           | Aberto                                                                                        |
 
 ---
@@ -73,11 +73,11 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 | **Data e Hora**      | 26/08/2025 14:22                                                                              |
 | **Resultado Esperado** | O botão deve possuir texto visível ou atributo alternativo (`aria-label`, `title`, `aria-labelledby`) que descreva sua função. |
 | **Resultado Atual**  | O botão `video-annotations-button` não possui texto interno nem atributos de acessibilidade, ficando sem contexto para leitores de tela. |
-| **Evidências**       | [Vídeo](https://jam.dev/c/eb1e707a-2f07-4980-b5f3-a9f55c179e4e) Relatório do **axe accessibility**: *"Ensure buttons have discernible text"* |
+| **Evidências**       | [[Vídeo]](https://jam.dev/c/eb1e707a-2f07-4980-b5f3-a9f55c179e4e) Relatório do **axe accessibility**: *"Ensure buttons have discernible text"* |
 | **Prioridade**       | Baixa                                                                                          |
 | **Severidade**       | Baixa                                                                                          |
 | **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Windows 11                                |
-| **Rastreabilidade**  | [[TE03] - Teste Exploratórios (Acessibilidade)](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[REQ-004] – Requisito de Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki#requisitos) |
+| **Rastreabilidade**  | [[TE03] - Teste Exploratórios (Acessibilidade)](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[CT19] – Responsividade e Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki/Casos-de-teste#ct19--responsividade-e-acessibilidade) <br> [[REQ-018] – Responsividade e Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki#requisitos) |
 | **Status**           | Aberto                                                                                        |
 
 ---
@@ -94,7 +94,7 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 | **Data e Hora**      | 26/08/2025 14:24                                                                              |
 | **Resultado Esperado** | O botão deve possuir texto visível ou atributo alternativo (`aria-label`, `title`, `aria-labelledby`) que descreva sua função. |
 | **Resultado Atual**  | O botão `video-blur-button` não possui texto interno nem atributos de acessibilidade, ficando sem contexto para leitores de tela. |
-| **Evidências**       | [Vídeo](https://jam.dev/c/eb1e707a-2f07-4980-b5f3-a9f55c179e4e)Relatório do **axe accessibility**: *"Ensure buttons have discernible text"* |
+| **Evidências**       | [[Vídeo]](https://jam.dev/c/eb1e707a-2f07-4980-b5f3-a9f55c179e4e)Relatório do **axe accessibility**: *"Ensure buttons have discernible text"* |
 | **Prioridade**       | Baixa                                                                                          |
 | **Severidade**       | Baixa                                                                                          |
 | **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Windows 11                                |

@@ -94,7 +94,7 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 | **Data e Hora**      | 26/08/2025 14:24                                                                              |
 | **Resultado Esperado** | O botão deve possuir texto visível ou atributo alternativo (`aria-label`, `title`, `aria-labelledby`) que descreva sua função. |
 | **Resultado Atual**  | O botão `video-blur-button` não possui texto interno nem atributos de acessibilidade, ficando sem contexto para leitores de tela. |
-| **Evidências**       | [[Vídeo]](https://jam.dev/c/eb1e707a-2f07-4980-b5f3-a9f55c179e4e)Relatório do **axe accessibility**: *"Ensure buttons have discernible text"* |
+| **Evidências**       | [[Vídeo]] (https://jam.dev/c/eb1e707a-2f07-4980-b5f3-a9f55c179e4e)Relatório do **axe accessibility**: *"Ensure buttons have discernible text"* |
 | **Prioridade**       | Baixa                                                                                          |
 | **Severidade**       | Baixa                                                                                          |
 | **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Windows 11                                |

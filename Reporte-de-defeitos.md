@@ -37,3 +37,66 @@ Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
 | **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Android 14 / iOS 17                                |
 | **Rastreabilidade**  | [[TE02] - Teste Exploratórios (Responsividade)](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[CT19] – Responsividade e Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki/Casos-de-teste#ct19--responsividade-e-acessibilidade) <br> [[REQ-018] — Funcionalidade: Responsividade e Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki#requisitos) |
 | **Status**           | Aberto                                                                                        |
+
+---
+
+# Defeito (DEF-003)
+
+Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
+
+| Campo                | Descrição                                                                                      |
+|----------------------|-----------------------------------------------------------------------------------------------|
+| **ID**               | DEF-003                                                                                       |
+| **Título**           | Campo Select de prioridade sem nome acessível para leitores de tela                            |
+| **Testador**         | Neto Accioly                                                                                  |
+| **Data e Hora**      | 26/08/2025 14:20                                                                              |
+| **Resultado Esperado** | O campo Select deve possuir um nome acessível (via `<label>`, `aria-label` ou `aria-labelledby`) para que leitores de tela possam informar o contexto ao usuário. |
+| **Resultado Atual**  | O campo Select de prioridade (`id="taskPriority"`) não possui rótulo associado nem atributos alternativos, impedindo que tecnologias assistivas identifiquem sua função. |
+| **Evidências**       | Relatório do **axe accessibility**: *"Ensure select element has an accessible name"* |
+| **Prioridade**       | Alta                                                                                          |
+| **Severidade**       | Alta                                                                                          |
+| **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Windows 11                                |
+| **Rastreabilidade**  | [[TE03] - Teste Exploratórios (Acessibilidade)](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[REQ-004] – Requisito de Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki#requisitos) |
+| **Status**           | Aberto                                                                                        |
+
+---
+
+# Defeito (DEF-004)
+
+Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
+
+| Campo                | Descrição                                                                                      |
+|----------------------|-----------------------------------------------------------------------------------------------|
+| **ID**               | DEF-004                                                                                       |
+| **Título**           | Botão `video-annotations-button` sem texto acessível                                           |
+| **Testador**         | Neto Accioly                                                                                  |
+| **Data e Hora**      | 26/08/2025 14:22                                                                              |
+| **Resultado Esperado** | O botão deve possuir texto visível ou atributo alternativo (`aria-label`, `title`, `aria-labelledby`) que descreva sua função. |
+| **Resultado Atual**  | O botão `video-annotations-button` não possui texto interno nem atributos de acessibilidade, ficando sem contexto para leitores de tela. |
+| **Evidências**       | Relatório do **axe accessibility**: *"Ensure buttons have discernible text"* |
+| **Prioridade**       | Alta                                                                                          |
+| **Severidade**       | Alta                                                                                          |
+| **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Windows 11                                |
+| **Rastreabilidade**  | [[TE03] - Teste Exploratórios (Acessibilidade)](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[REQ-004] – Requisito de Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki#requisitos) |
+| **Status**           | Aberto                                                                                        |
+
+---
+
+# Defeito (DEF-005)
+
+Baseado na ISO-29119-3 e em ferramentas de gestão de defeitos.
+
+| Campo                | Descrição                                                                                      |
+|----------------------|-----------------------------------------------------------------------------------------------|
+| **ID**               | DEF-005                                                                                       |
+| **Título**           | Botão `video-blur-button` sem texto acessível                                                  |
+| **Testador**         | Neto Accioly                                                                                  |
+| **Data e Hora**      | 26/08/2025 14:24                                                                              |
+| **Resultado Esperado** | O botão deve possuir texto visível ou atributo alternativo (`aria-label`, `title`, `aria-labelledby`) que descreva sua função. |
+| **Resultado Atual**  | O botão `video-blur-button` não possui texto interno nem atributos de acessibilidade, ficando sem contexto para leitores de tela. |
+| **Evidências**       | Relatório do **axe accessibility**: *"Ensure buttons have discernible text"* |
+| **Prioridade**       | Alta                                                                                          |
+| **Severidade**       | Alta                                                                                          |
+| **Informações sobre o Software** | Versão: 1.0.0<br>Ambiente: Chrome Versão 139.0.7258.128 (Versão oficial) 64 bits, Windows 11                                |
+| **Rastreabilidade**  | [[TE03] - Teste Exploratórios (Acessibilidade)](https://github.com/Neto-Accioly/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-(Testes-Explorat%C3%B3rios)) <br> [[REQ-004] – Requisito de Acessibilidade](https://github.com/Neto-Accioly/portfolio/wiki#requisitos) |
+| **Status**           | Aberto                                                                                        |
